@@ -47,6 +47,11 @@
         {
           "question": "In welke provincie ligt Lelystad, de in 2026 gekozen Koningsdagstad voor 2027?",
           "answer": "Flevoland"
+        },
+        {
+          "question": "Voor welke voorziening stelde de Nederlandse minister van Volkshuisvesting in december 2026 honderden miljoenen euro's beschikbaar aan gemeenten?",
+          "answer": "Nieuwe woningen",
+          "source": "https://www.rijksoverheid.nl/actueel"
         }
       ]
     },
@@ -278,6 +283,26 @@
         {
           "question": "Welke internationale organisatie meldde in december 2026 een uitzonderlijk sterke El Niño?",
           "answer": "Wereld Meteorologische Organisatie (WMO)"
+        },
+        {
+          "question": "Welke nieuwe ruimtetelescoop van NASA werd eind augustus 2026 gelanceerd?",
+          "answer": "Nancy Grace Roman Space Telescope",
+          "source": "https://nrmnrd.com/story/year-in-tech-2026/"
+        },
+        {
+          "question": "Met welk type raket werd de Roman-ruimtetelescoop in 2026 gelanceerd?",
+          "answer": "Falcon Heavy",
+          "source": "https://nrmnrd.com/story/year-in-tech-2026/"
+        },
+        {
+          "question": "Welke grote nevel stond op een van de eerste beelden van de Roman-telescoop in december 2026?",
+          "answer": "Carinanevel",
+          "source": "https://nrmnrd.com/story/year-in-tech-2026/"
+        },
+        {
+          "question": "Welk onderdeel van Starship werd in november 2026 voor het eerst na een reis naar een baan om de aarde door de lanceertoren opgevangen?",
+          "answer": "De bovenste rakettrap (Starship zelf)",
+          "source": "https://nrmnrd.com/story/year-in-tech-2026/"
         }
       ]
     },
@@ -457,6 +482,16 @@
         {
           "question": "Welke bekende online bouw- en battle-royalegame stond in 2026 tegenover Roblox in onderzoek naar speeltijd?",
           "answer": "Fortnite"
+        },
+        {
+          "question": "Op welke twee consolefamilies verscheen GTA VI in november 2026?",
+          "answer": "PlayStation 5 en Xbox Series X/S",
+          "source": "https://nrmnrd.com/story/year-in-tech-2026/"
+        },
+        {
+          "question": "Welke gamestudio bracht in november 2026 Grand Theft Auto VI uit?",
+          "answer": "Rockstar Games",
+          "source": "https://nrmnrd.com/story/year-in-tech-2026/"
         }
       ]
     },
@@ -543,6 +578,86 @@
         {
           "question": "Welke vijf landen organiseerden gezamenlijk het EK vrouwenhandbal dat in december 2026 begon?",
           "answer": "Tsjechië, Polen, Roemenië, Slowakije en Turkije"
+        },
+        {
+          "question": "Wie won voor Nederland de eerste gouden medaille op de Winterspelen van 2026?",
+          "answer": "Jutta Leerdam",
+          "source": "https://www.teamnl.org/artikelen/2026/02/alle-medailles-van-teamnl-op-de-winterspelen-in-milaan"
+        },
+        {
+          "question": "Welke Nederlandse schaatsster won in Milaan olympisch goud op de 500 meter langebaan?",
+          "answer": "Femke Kok",
+          "source": "https://www.teamnl.org/artikelen/2026/02/alle-medailles-van-teamnl-op-de-winterspelen-in-milaan"
+        },
+        {
+          "question": "Welke Nederlandse shorttrackster won in 2026 olympisch goud op zowel de 500 als de 1000 meter?",
+          "answer": "Xandra Velzeboer",
+          "source": "https://www.teamnl.org/artikelen/2026/02/alle-medailles-van-teamnl-op-de-winterspelen-in-milaan"
+        },
+        {
+          "question": "Welke Nederlandse shorttracker won in Milaan goud op de 1000 en 1500 meter?",
+          "answer": "Jens van 't Wout",
+          "source": "https://www.teamnl.org/artikelen/2026/02/alle-medailles-van-teamnl-op-de-winterspelen-in-milaan"
+        },
+        {
+          "question": "Welke Nederlandse schaatser pakte in 2026 olympisch goud op de massastart bij de mannen?",
+          "answer": "Jorrit Bergsma",
+          "source": "https://www.teamnl.org/artikelen/2026/02/alle-medailles-van-teamnl-op-de-winterspelen-in-milaan"
+        },
+        {
+          "question": "Welke Nederlandse schaatsster won in 2026 olympisch goud op de massastart bij de vrouwen?",
+          "answer": "Marijke Groenewoud",
+          "source": "https://www.teamnl.org/artikelen/2026/02/alle-medailles-van-teamnl-op-de-winterspelen-in-milaan"
+        },
+        {
+          "question": "Welke schaatsster won namens Nederland in Milaan de olympische 1500 meter op de langebaan?",
+          "answer": "Antoinette Rijpma-de Jong",
+          "source": "https://www.teamnl.org/artikelen/2026/02/alle-medailles-van-teamnl-op-de-winterspelen-in-milaan"
+        },
+        {
+          "question": "Welke Nederlandse schaatser pakte in Milaan zilver op zowel de 500 als de 1000 meter?",
+          "answer": "Jenning de Boo",
+          "source": "https://www.teamnl.org/artikelen/2026/02/alle-medailles-van-teamnl-op-de-winterspelen-in-milaan"
+        },
+        {
+          "question": "Welke Nederlandse schaatsster won in Milaan zilver op de 5000 meter?",
+          "answer": "Merel Conijn",
+          "source": "https://www.teamnl.org/artikelen/2026/02/alle-medailles-van-teamnl-op-de-winterspelen-in-milaan"
+        },
+        {
+          "question": "Welke medaillekleur behaalde Kjeld Nuis op de olympische 1500 meter van 2026?",
+          "answer": "Brons",
+          "source": "https://www.teamnl.org/artikelen/2026/02/alle-medailles-van-teamnl-op-de-winterspelen-in-milaan"
+        },
+        {
+          "question": "Welke broer van Jens van 't Wout won in Milaan zilver op de 500 meter shorttrack?",
+          "answer": "Melle van 't Wout",
+          "source": "https://www.teamnl.org/artikelen/2026/02/alle-medailles-van-teamnl-op-de-winterspelen-in-milaan"
+        },
+        {
+          "question": "Welke twee Nederlandse sporters droegen de vlag bij de afsluiting van de Winterspelen van 2026?",
+          "answer": "Xandra Velzeboer en Jorrit Bergsma",
+          "source": "https://www.teamnl.org/artikelen/2026/02/alle-medailles-van-teamnl-op-de-winterspelen-in-milaan"
+        },
+        {
+          "question": "In welke Italiaanse stad werd de sluitingsceremonie van de Winterspelen van 2026 gehouden?",
+          "answer": "Verona",
+          "source": "https://www.teamnl.org/artikelen/2026/02/alle-medailles-van-teamnl-op-de-winterspelen-in-milaan"
+        },
+        {
+          "question": "Hoeveel gouden medailles behaalde Nederland op de Winterspelen van 2026?",
+          "answer": "Tien",
+          "source": "https://www.teamnl.org/artikelen/2026/02/alle-medailles-van-teamnl-op-de-winterspelen-in-milaan"
+        },
+        {
+          "question": "Hoeveel medailles won Nederland in totaal op de Winterspelen van 2026?",
+          "answer": "Twintig",
+          "source": "https://www.teamnl.org/artikelen/2026/02/alle-medailles-van-teamnl-op-de-winterspelen-in-milaan"
+        },
+        {
+          "question": "Bij welke twee sporten won Nederland al zijn gouden medailles in Milaan?",
+          "answer": "Langebaanschaatsen en shorttrack",
+          "source": "https://www.teamnl.org/artikelen/2026/02/alle-medailles-van-teamnl-op-de-winterspelen-in-milaan"
         }
       ]
     },
@@ -560,6 +675,106 @@
         {
           "question": "Welke speciale Nederlandse monumentendag bood op 12 september 2026 toegang tot historische gebouwen?",
           "answer": "Open Monumentendag"
+        }
+      ]
+    },
+    {
+      "name": "Technologie en AI",
+      "questions": [
+        {
+          "question": "Welke AI van Google werd in januari 2026 gekozen als technologie achter de vernieuwde Siri?",
+          "answer": "Gemini",
+          "source": "https://nrmnrd.com/story/year-in-tech-2026/"
+        },
+        {
+          "question": "Welke topman volgde Tim Cook in september 2026 op als CEO van Apple?",
+          "answer": "John Ternus",
+          "source": "https://nrmnrd.com/story/year-in-tech-2026/"
+        },
+        {
+          "question": "Hoe heet de eerste opvouwbare iPhone die in oktober 2026 uitkwam?",
+          "answer": "iPhone Duo",
+          "source": "https://nrmnrd.com/story/year-in-tech-2026/"
+        },
+        {
+          "question": "Welk besturingssysteem kreeg in juni 2026 onverwacht een extra jaar gratis beveiligingsupdates?",
+          "answer": "Windows 10",
+          "source": "https://nrmnrd.com/story/year-in-tech-2026/"
+        },
+        {
+          "question": "Welke e-maildienst had in november 2026 wereldwijd last van een grote storing?",
+          "answer": "Outlook",
+          "source": "https://nrmnrd.com/story/year-in-tech-2026/"
+        },
+        {
+          "question": "Welke AI-onderneming achter Claude ging in november 2026 naar de beurs?",
+          "answer": "Anthropic",
+          "source": "https://nrmnrd.com/story/year-in-tech-2026/"
+        },
+        {
+          "question": "Welke AI-onderneming werd in februari 2026 samengevoegd met SpaceX?",
+          "answer": "xAI",
+          "source": "https://nrmnrd.com/story/year-in-tech-2026/"
+        },
+        {
+          "question": "Welke fabrikant van grafische chips kreeg Jensen Huang in november 2026 terug als CEO?",
+          "answer": "Nvidia",
+          "source": "https://nrmnrd.com/story/year-in-tech-2026/"
+        },
+        {
+          "question": "Welke digitale leeromgeving kwam in mei 2026 in het nieuws door een grote hack tijdens de examenperiode?",
+          "answer": "Canvas",
+          "source": "https://nrmnrd.com/story/year-in-tech-2026/"
+        },
+        {
+          "question": "Welke twee grote sociale videoplatformbedrijven werden in maart 2026 door een jury in Los Angeles nalatig bevonden vanwege sociale-mediaverslaving?",
+          "answer": "Meta en YouTube",
+          "source": "https://nrmnrd.com/story/year-in-tech-2026/"
+        },
+        {
+          "question": "Welke Amerikaanse AI-chipmaker ging in mei 2026 naar de Nasdaq?",
+          "answer": "Cerebras",
+          "source": "https://nrmnrd.com/story/year-in-tech-2026/"
+        },
+        {
+          "question": "Welke Zuid-Koreaanse fabrikant van geheugenchips kreeg in juli 2026 een beursnotering in New York?",
+          "answer": "SK hynix",
+          "source": "https://nrmnrd.com/story/year-in-tech-2026/"
+        },
+        {
+          "question": "Welk Australisch supermarktbedrijf meldde begin december 2026 een groot datalek?",
+          "answer": "Woolworths",
+          "source": "https://nrmnrd.com/story/year-in-tech-2026/"
+        },
+        {
+          "question": "Welke nationale postdienst meldde in december 2026 eveneens een cyberincident in Australië?",
+          "answer": "Australia Post",
+          "source": "https://nrmnrd.com/story/year-in-tech-2026/"
+        },
+        {
+          "question": "Welke technologie had volgens een CBS-bericht in december 2026 voor het eerst meer dan de helft van de Nederlanders vanaf twaalf jaar gebruikt?",
+          "answer": "Generatieve AI",
+          "source": "https://tweakers.net/tag/Nederland/nieuws/2026/"
+        }
+      ]
+    },
+    {
+      "name": "Internet en sociale media",
+      "questions": [
+        {
+          "question": "Welk land keek in december 2026 terug op het eerste jaar van zijn sociale-mediaverbod voor kinderen onder de 16?",
+          "answer": "Australië",
+          "source": "https://nrmnrd.com/story/year-in-tech-2026/"
+        }
+      ]
+    },
+    {
+      "name": "Dieren en natuur",
+      "questions": [
+        {
+          "question": "Welk soort water uit sloten, rivieren en meren onderzocht het RIVM in december 2026 op risico's bij het bewateren van groente en fruit?",
+          "answer": "Oppervlaktewater",
+          "source": "https://www.rivm.nl/nieuws"
         }
       ]
     }
