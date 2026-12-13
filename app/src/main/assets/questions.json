@@ -1,0 +1,140 @@
+{
+  "title": "Oudjaarsquiz 2026",
+  "categories": [
+    {
+      "name": "Algemene kennis",
+      "questions": [
+        {
+          "question": "Wat is de hoofdstad van Australië?",
+          "answer": "Canberra"
+        },
+        {
+          "question": "Hoeveel zijden heeft een zeshoek?",
+          "answer": "Zes"
+        },
+        {
+          "question": "Welke planeet staat het dichtst bij de zon?",
+          "answer": "Mercurius"
+        },
+        {
+          "question": "Wat is het chemische symbool voor goud?",
+          "answer": "Au"
+        },
+        {
+          "question": "Welke oceaan is de grootste?",
+          "answer": "Stille Oceaan"
+        },
+        {
+          "question": "Hoeveel toetsen heeft een standaardpiano?",
+          "answer": "88"
+        },
+        {
+          "question": "Wie schilderde De Nachtwacht?",
+          "answer": "Rembrandt van Rijn"
+        },
+        {
+          "question": "Welke taal spreekt men voornamelijk in Brazilië?",
+          "answer": "Portugees"
+        },
+        {
+          "question": "Hoeveel minuten zitten er in drie uur?",
+          "answer": "180"
+        },
+        {
+          "question": "Wat is het grootste landdier?",
+          "answer": "Afrikaanse olifant"
+        }
+      ]
+    },
+    {
+      "name": "Eten en drinken",
+      "questions": [
+        {
+          "question": "Wat is het hoofdingrediënt van guacamole?",
+          "answer": "Avocado"
+        },
+        {
+          "question": "Uit welk land komt feta oorspronkelijk?",
+          "answer": "Griekenland"
+        },
+        {
+          "question": "Van welke vrucht wordt cider meestal gemaakt?",
+          "answer": "Appel"
+        },
+        {
+          "question": "Welke peulvrucht is de basis van hummus?",
+          "answer": "Kikkererwt"
+        },
+        {
+          "question": "Welke specerij geeft traditionele paella haar gele kleur?",
+          "answer": "Saffraan"
+        },
+        {
+          "question": "Van welk dier komt traditionele buffelmozzarella?",
+          "answer": "Waterbuffel"
+        },
+        {
+          "question": "Welke noot is de basis van marsepein?",
+          "answer": "Amandel"
+        },
+        {
+          "question": "Welke groente is de basis van zuurkool?",
+          "answer": "Witte kool"
+        },
+        {
+          "question": "Hoe heet Japanse gefermenteerde sojabonenpasta?",
+          "answer": "Miso"
+        },
+        {
+          "question": "Welke vrucht wordt traditioneel gebruikt voor tarte tatin?",
+          "answer": "Appel"
+        }
+      ]
+    },
+    {
+      "name": "Film en muziek",
+      "questions": [
+        {
+          "question": "Hoe heet de sneeuwpop in Frozen?",
+          "answer": "Olaf"
+        },
+        {
+          "question": "Welke band maakte Bohemian Rhapsody?",
+          "answer": "Queen"
+        },
+        {
+          "question": "Hoe heet de tovenaarsschool van Harry Potter?",
+          "answer": "Zweinstein"
+        },
+        {
+          "question": "Wie speelde Jack in Titanic uit 1997?",
+          "answer": "Leonardo DiCaprio"
+        },
+        {
+          "question": "Welke zanger stond bekend als de King of Pop?",
+          "answer": "Michael Jackson"
+        },
+        {
+          "question": "Hoe heet de cowboy in Toy Story?",
+          "answer": "Woody"
+        },
+        {
+          "question": "Welke groep zong Dancing Queen?",
+          "answer": "ABBA"
+        },
+        {
+          "question": "Welke kleur heeft Shrek?",
+          "answer": "Groen"
+        },
+        {
+          "question": "Welk instrument heeft meestal zes snaren?",
+          "answer": "Gitaar"
+        },
+        {
+          "question": "In welke filmreeks komt Darth Vader voor?",
+          "answer": "Star Wars"
+        }
+      ]
+    }
+  ]
+}
