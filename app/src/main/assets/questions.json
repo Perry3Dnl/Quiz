@@ -2,137 +2,564 @@
   "title": "Oudjaarsquiz 2026",
   "categories": [
     {
-      "name": "Algemene kennis",
+      "name": "Nederlands nieuws",
       "questions": [
         {
-          "question": "Wat is de hoofdstad van Australië?",
-          "answer": "Canberra"
+          "question": "Wie werd in 2026 minister-president van Nederland?",
+          "answer": "Rob Jetten"
         },
         {
-          "question": "Hoeveel zijden heeft een zeshoek?",
-          "answer": "Zes"
+          "question": "Welke partij van de nieuwe premier maakte in 2026 deel uit van het kabinet?",
+          "answer": "D66"
         },
         {
-          "question": "Welke planeet staat het dichtst bij de zon?",
-          "answer": "Mercurius"
+          "question": "Welke twee andere partijen vormden samen met D66 het kabinet-Jetten?",
+          "answer": "VVD en CDA"
         },
         {
-          "question": "Wat is het chemische symbool voor goud?",
-          "answer": "Au"
+          "question": "In welke stad werd op Prinsjesdag 2026 de troonrede uitgesproken?",
+          "answer": "Den Haag"
         },
         {
-          "question": "Welke oceaan is de grootste?",
+          "question": "In welk gebouw las de koning op Prinsjesdag 2026 de troonrede voor?",
+          "answer": "Koninklijke Schouwburg"
+        },
+        {
+          "question": "Voor welk begrotingsjaar presenteerde het kabinet op Prinsjesdag 2026 zijn plannen?",
+          "answer": "2027"
+        },
+        {
+          "question": "Welke Nederlandse stad werd in juli 2026 aangewezen als gaststad voor Koningsdag 2027?",
+          "answer": "Lelystad"
+        },
+        {
+          "question": "Welke bekende Nederlandse jeugdnieuwsuitzending kreeg in 2026 de Ere Zilveren Nipkowschijf?",
+          "answer": "NOS Jeugdjournaal"
+        },
+        {
+          "question": "Welke Nederlandse nieuwsorganisatie besloot in 2026 vanwege bezuinigingen te stoppen met haar traditionele algemene tv-jaaroverzicht?",
+          "answer": "NOS"
+        },
+        {
+          "question": "Op welke dag van de week viel Koningsdag in 2026?",
+          "answer": "Maandag"
+        },
+        {
+          "question": "In welke provincie ligt Lelystad, de in 2026 gekozen Koningsdagstad voor 2027?",
+          "answer": "Flevoland"
+        }
+      ]
+    },
+    {
+      "name": "Wereldnieuws",
+      "questions": [
+        {
+          "question": "Welk land vierde in 2026 250 jaar sinds zijn onafhankelijkheidsverklaring?",
+          "answer": "Verenigde Staten"
+        },
+        {
+          "question": "In welke maand vond het Amerikaanse onafhankelijkheidsjubileum van 2026 plaats?",
+          "answer": "Juli"
+        },
+        {
+          "question": "Welke paus bracht in mei 2026 een document uit waarin hij waarschuwde voor de macht van kunstmatige intelligentie?",
+          "answer": "Paus Leo XIV"
+        },
+        {
+          "question": "Welke weerscyclus werd in december 2026 door de WMO beschreven als uitzonderlijk sterk?",
+          "answer": "El Niño"
+        },
+        {
+          "question": "Welke Belgische premier kondigde op 12 december 2026 zijn ontslag aan?",
+          "answer": "Bart De Wever"
+        },
+        {
+          "question": "Welke partij won in november 2026 onder leiding van Alberto Núñez Feijóo de Spaanse verkiezingen?",
+          "answer": "Partido Popular (Volkspartij)"
+        },
+        {
+          "question": "Welk land koos in december 2026 Adama Barrow opnieuw als president?",
+          "answer": "Gambia"
+        },
+        {
+          "question": "Welke Duitse deelstaat kwam in 2026 in het nieuws door een grote verkiezingswinst van de AfD?",
+          "answer": "Saksen-Anhalt"
+        },
+        {
+          "question": "Welke autonome regio stond in december 2026 centraal in een onafhankelijkheidsbesluit van Papoea-Nieuw-Guinea?",
+          "answer": "Bougainville"
+        }
+      ]
+    },
+    {
+      "name": "Pokémon",
+      "questions": [
+        {
+          "question": "Hoeveel jaar bestond Pokémon in 2026?",
+          "answer": "30 jaar"
+        },
+        {
+          "question": "Hoeveel jaar bestond Pokémon GO in 2026?",
+          "answer": "10 jaar"
+        },
+        {
+          "question": "Welke twee nieuwe Pokémon-hoofdspellen werden tijdens Pokémon Day 2026 aangekondigd?",
+          "answer": "Pokémon Winds en Pokémon Waves"
+        },
+        {
+          "question": "Hoe heet het grasachtige kuikentje dat in februari 2026 als nieuwe starter werd onthuld?",
+          "answer": "Browt"
+        },
+        {
+          "question": "Hoe heet de vuurstarter die in februari 2026 als puppy werd gepresenteerd?",
+          "answer": "Pombon"
+        },
+        {
+          "question": "Hoe heet de watergekko die in 2026 als nieuwe starter werd aangekondigd?",
+          "answer": "Gecqua"
+        },
+        {
+          "question": "Welke taal werd in 2026 aangekondigd als nieuwe taaloptie voor Pokémon Winds en Waves?",
+          "answer": "Braziliaans-Portugees"
+        },
+        {
+          "question": "In welke Amerikaanse stad vonden de Pokémon World Championships van 2026 plaats?",
+          "answer": "San Francisco"
+        },
+        {
+          "question": "Hoe heet de nieuwe Pokémon-fanconventie die daar in 2026 voor het eerst plaatsvond?",
+          "answer": "PokémonXP"
+        },
+        {
+          "question": "Welke Pokémon-game uit 2026 draait om het bouwen van een gezellige wereld voor Pokémon?",
+          "answer": "Pokémon Pokopia"
+        },
+        {
+          "question": "Op welke spelcomputer verscheen Pokémon Pokopia in maart 2026?",
+          "answer": "Nintendo Switch 2"
+        },
+        {
+          "question": "Met hoeveel andere spelers kun je maximaal tegelijk Pokémon Pokopia spelen?",
+          "answer": "Drie"
+        },
+        {
+          "question": "Welke Pokémon-game verscheen in april 2026 en richt zich op gevechten?",
+          "answer": "Pokémon Champions"
+        },
+        {
+          "question": "Welke twee klassieke Pokémon-remakes werden op Pokémon Day 2026 opnieuw uitgebracht?",
+          "answer": "FireRed en LeafGreen"
+        },
+        {
+          "question": "Welke opslagdienst verbindt Pokémon uit verschillende spellen en speelde een rol bij de aankondigingen van Champions?",
+          "answer": "Pokémon HOME"
+        },
+        {
+          "question": "Welke LEGO-Pokémon werd tijdens PokémonXP 2026 als enorme gezamenlijke slangachtige bouwcreatie gemaakt?",
+          "answer": "Rayquaza"
+        },
+        {
+          "question": "Welke drie volledig geëvolueerde Kanto-starters werden in 2026 als enorme LEGO-modellen getoond?",
+          "answer": "Venusaur, Charizard en Blastoise"
+        },
+        {
+          "question": "Hoe heet de Pokémon-animatiefilm die in augustus 2026 werd aangekondigd?",
+          "answer": "Pokémon: Wild Card"
+        },
+        {
+          "question": "Welke vermommings-Pokémon speelt een belangrijke rol in die in 2026 aangekondigde film?",
+          "answer": "Mimikyu"
+        },
+        {
+          "question": "Welke Britse animatiestudio werkt aan de in 2026 getoonde stop-motionserie met Sirfetch'd en Pichu?",
+          "answer": "Aardman"
+        },
+        {
+          "question": "Op welke streamingdienst werd die nieuwe Pokémon-stop-motionserie in 2026 aangekondigd?",
+          "answer": "Disney+"
+        },
+        {
+          "question": "Welke Pokémon-regio vormt het decor van de in 2026 aangekondigde avonturen van Sirfetch'd en Pichu?",
+          "answer": "Galar"
+        },
+        {
+          "question": "Welke bijzondere vorm van Mega Evolutie werd in september 2026 aan Pokémon Champions toegevoegd?",
+          "answer": "Z Mega Evolution"
+        },
+        {
+          "question": "Welke drie legendarische Johto-Pokémon werden in augustus 2026 getoond voor de nieuwe ex-sterrenserie kaarten?",
+          "answer": "Raikou, Entei en Suicune"
+        },
+        {
+          "question": "Welke twee evoluties van Eevee werden in augustus 2026 aangekondigd voor Pokémon UNITE?",
+          "answer": "Jolteon en Flareon"
+        },
+        {
+          "question": "Hoe heet de Pokémon GO-jubileumcampagne waarin fans hun favoriet konden delen?",
+          "answer": "What's Your Favorite?"
+        },
+        {
+          "question": "Welke draagbare Nintendo-spelcomputer inspireerde de Pokémon-muziekjukebox uit 2026?",
+          "answer": "Game Boy"
+        },
+        {
+          "question": "Welke regio staat centraal in die Pokémon-muziekcollectie uit 2026?",
+          "answer": "Kanto"
+        },
+        {
+          "question": "Op welke datum werd Pokémon Day 2026 gevierd?",
+          "answer": "27 februari"
+        }
+      ]
+    },
+    {
+      "name": "Wetenschap en ruimtevaart",
+      "questions": [
+        {
+          "question": "Hoe heette de bemande NASA-missie die in april 2026 om de maan vloog?",
+          "answer": "Artemis II"
+        },
+        {
+          "question": "Hoe heette de capsule waarmee de astronauten die maanreis maakten?",
+          "answer": "Orion"
+        },
+        {
+          "question": "Welke raket bracht de Orion-capsule in april 2026 de ruimte in?",
+          "answer": "Space Launch System (SLS)"
+        },
+        {
+          "question": "Hoeveel astronauten zaten aan boord van Artemis II?",
+          "answer": "Vier"
+        },
+        {
+          "question": "Welke astronaut was de commandant van Artemis II?",
+          "answer": "Reid Wiseman"
+        },
+        {
+          "question": "Welke astronaut was de piloot van Artemis II?",
+          "answer": "Victor Glover"
+        },
+        {
+          "question": "Welke Amerikaanse vrouwelijke astronaut vloog in 2026 mee rond de maan?",
+          "answer": "Christina Koch"
+        },
+        {
+          "question": "Welke Canadese astronaut vloog mee tijdens Artemis II?",
+          "answer": "Jeremy Hansen"
+        },
+        {
+          "question": "Vanaf welk ruimtevaartcentrum in Florida vertrok Artemis II?",
+          "answer": "Kennedy Space Center"
+        },
+        {
+          "question": "In welke oceaan landde de capsule na de maanreis in april 2026?",
           "answer": "Stille Oceaan"
         },
         {
-          "question": "Hoeveel toetsen heeft een standaardpiano?",
-          "answer": "88"
+          "question": "Ongeveer hoeveel dagen duurde Artemis II?",
+          "answer": "Tien dagen"
         },
         {
-          "question": "Wie schilderde De Nachtwacht?",
-          "answer": "Rembrandt van Rijn"
+          "question": "Welke Apollo-missie was de laatste bemande maanreis vóór Artemis II?",
+          "answer": "Apollo 17"
         },
         {
-          "question": "Welke taal spreekt men voornamelijk in Brazilië?",
-          "answer": "Portugees"
+          "question": "In welk jaar vond die vorige bemande maanreis plaats, vóór de terugkeer in 2026?",
+          "answer": "1972"
         },
         {
-          "question": "Hoeveel minuten zitten er in drie uur?",
-          "answer": "180"
+          "question": "Welke Amerikaanse stad verwelkomde de astronauten na hun terugkeer in april 2026?",
+          "answer": "Houston"
         },
         {
-          "question": "Wat is het grootste landdier?",
-          "answer": "Afrikaanse olifant"
+          "question": "Op welke hemellichaam landde de bemanning van Artemis II niet, maar vloog er wel omheen?",
+          "answer": "De maan"
+        },
+        {
+          "question": "Welke internationale organisatie meldde in december 2026 een uitzonderlijk sterke El Niño?",
+          "answer": "Wereld Meteorologische Organisatie (WMO)"
         }
       ]
     },
     {
-      "name": "Eten en drinken",
+      "name": "Film en series",
       "questions": [
         {
-          "question": "Wat is het hoofdingrediënt van guacamole?",
-          "answer": "Avocado"
+          "question": "Welke animatiefilm won in maart 2026 de Oscar voor beste animatiefilm?",
+          "answer": "KPop Demon Hunters"
         },
         {
-          "question": "Uit welk land komt feta oorspronkelijk?",
-          "answer": "Griekenland"
+          "question": "Welk nummer uit KPop Demon Hunters won in 2026 een Oscar?",
+          "answer": "Golden"
         },
         {
-          "question": "Van welke vrucht wordt cider meestal gemaakt?",
-          "answer": "Appel"
+          "question": "Wie won in 2026 de Oscar voor beste mannelijke hoofdrol in Sinners?",
+          "answer": "Michael B. Jordan"
         },
         {
-          "question": "Welke peulvrucht is de basis van hummus?",
-          "answer": "Kikkererwt"
+          "question": "Wie won in 2026 de Oscar voor beste vrouwelijke hoofdrol in Hamnet?",
+          "answer": "Jessie Buckley"
         },
         {
-          "question": "Welke specerij geeft traditionele paella haar gele kleur?",
-          "answer": "Saffraan"
+          "question": "Welke acteur won in 2026 een Oscar voor zijn bijrol in One Battle after Another?",
+          "answer": "Sean Penn"
         },
         {
-          "question": "Van welk dier komt traditionele buffelmozzarella?",
-          "answer": "Waterbuffel"
+          "question": "Welke actrice won in 2026 de Oscar voor haar bijrol in Weapons?",
+          "answer": "Amy Madigan"
         },
         {
-          "question": "Welke noot is de basis van marsepein?",
-          "answer": "Amandel"
+          "question": "Wie presenteerde de Oscaruitreiking in maart 2026?",
+          "answer": "Conan O'Brien"
         },
         {
-          "question": "Welke groente is de basis van zuurkool?",
-          "answer": "Witte kool"
+          "question": "Hoeveelste editie van de Oscars werd in maart 2026 gehouden?",
+          "answer": "98e"
         },
         {
-          "question": "Hoe heet Japanse gefermenteerde sojabonenpasta?",
-          "answer": "Miso"
+          "question": "Welke korte animatiefilm won in 2026 een Oscar en heeft parels in de titel?",
+          "answer": "The Girl Who Cried Pearls"
         },
         {
-          "question": "Welke vrucht wordt traditioneel gebruikt voor tarte tatin?",
-          "answer": "Appel"
+          "question": "Welke film won in 2026 de Oscar voor casting?",
+          "answer": "One Battle after Another"
+        },
+        {
+          "question": "Welke documentaire met de naam van een Russische president in de titel won in 2026 een Oscar?",
+          "answer": "Mr. Nobody against Putin"
+        },
+        {
+          "question": "Welke Disney-film over een konijn en een vos was in 2026 genomineerd voor beste animatiefilm?",
+          "answer": "Zootopia 2"
+        },
+        {
+          "question": "Welke Pixar-film over een jongen in de ruimte was in 2026 genomineerd voor beste animatiefilm?",
+          "answer": "Elio"
         }
       ]
     },
     {
-      "name": "Film en muziek",
+      "name": "Muziek",
       "questions": [
         {
-          "question": "Hoe heet de sneeuwpop in Frozen?",
-          "answer": "Olaf"
+          "question": "Welk land won het Eurovisie Songfestival in 2026?",
+          "answer": "Bulgarije"
         },
         {
-          "question": "Welke band maakte Bohemian Rhapsody?",
-          "answer": "Queen"
+          "question": "Hoe heet de zangeres die het Eurovisie Songfestival van 2026 won?",
+          "answer": "DARA"
         },
         {
-          "question": "Hoe heet de tovenaarsschool van Harry Potter?",
-          "answer": "Zweinstein"
+          "question": "Met welk nummer won DARA het Eurovisie Songfestival?",
+          "answer": "Bangaranga"
         },
         {
-          "question": "Wie speelde Jack in Titanic uit 1997?",
-          "answer": "Leonardo DiCaprio"
+          "question": "In welke stad werd het Eurovisie Songfestival van 2026 gehouden?",
+          "answer": "Wenen"
         },
         {
-          "question": "Welke zanger stond bekend als de King of Pop?",
-          "answer": "Michael Jackson"
+          "question": "Hoeveelste editie van het Eurovisie Songfestival vond in 2026 plaats?",
+          "answer": "70e"
         },
         {
-          "question": "Hoe heet de cowboy in Toy Story?",
-          "answer": "Woody"
+          "question": "Hoe heette de concertzaal waar het songfestival in 2026 werd gehouden?",
+          "answer": "Wiener Stadthalle"
         },
         {
-          "question": "Welke groep zong Dancing Queen?",
-          "answer": "ABBA"
+          "question": "Welk land eindigde in 2026 als tweede op het Eurovisie Songfestival?",
+          "answer": "Israël"
         },
         {
-          "question": "Welke kleur heeft Shrek?",
-          "answer": "Groen"
+          "question": "Welk land eindigde in 2026 als derde op het Eurovisie Songfestival?",
+          "answer": "Roemenië"
         },
         {
-          "question": "Welk instrument heeft meestal zes snaren?",
-          "answer": "Gitaar"
+          "question": "Met welk lied trad Noam Bettan op tijdens het songfestival van 2026?",
+          "answer": "Michelle"
         },
         {
-          "question": "In welke filmreeks komt Darth Vader voor?",
-          "answer": "Star Wars"
+          "question": "Hoe heet het nummer waarmee Alexandra Căpitănescu derde werd in 2026?",
+          "answer": "Choke Me"
+        },
+        {
+          "question": "Wat was het officiële thema van het Eurovisie Songfestival van 2026?",
+          "answer": "United by Music"
+        },
+        {
+          "question": "Hoeveel landen stonden in de finale van het songfestival in 2026?",
+          "answer": "25"
+        },
+        {
+          "question": "In welke maand was de finale van het Eurovisie Songfestival van 2026?",
+          "answer": "Mei"
+        },
+        {
+          "question": "Welke presentatrice met een bekende kristalfamilienaam presenteerde het Eurovisie Songfestival 2026?",
+          "answer": "Victoria Swarovski"
+        }
+      ]
+    },
+    {
+      "name": "Gaming",
+      "questions": [
+        {
+          "question": "Welke game won in december 2026 de Game of the Year-prijs bij The Game Awards?",
+          "answer": "Grand Theft Auto VI"
+        },
+        {
+          "question": "Welke Pokémon-game won bij The Game Awards 2026 de prijs voor beste familiespel?",
+          "answer": "Pokémon Pokopia"
+        },
+        {
+          "question": "Welke Zelda-remake won bij The Game Awards 2026 de prijs voor art direction?",
+          "answer": "The Legend of Zelda: Ocarina of Time"
+        },
+        {
+          "question": "Welke game was volgens Newzoo de meest gespeelde pc- en consolegame gemeten in uren van januari tot oktober 2026?",
+          "answer": "Roblox"
+        },
+        {
+          "question": "Welke Nintendo-game was volgens Newzoo de best verdienende nieuwe release in de eerste helft van 2026?",
+          "answer": "Tomodachi Life: Living the Dream"
+        },
+        {
+          "question": "Hoe heette de Minecraft-update die in maart 2026 werd aangekondigd met kubussen in de naam?",
+          "answer": "Chaos Cubed"
+        },
+        {
+          "question": "Welke opvolger van een Minecraft-avonturenspel werd tijdens Minecraft LIVE in maart 2026 aangekondigd?",
+          "answer": "Minecraft Dungeons II"
+        },
+        {
+          "question": "Hoe heette de derde Minecraft-update van 2026, met een thema rond de wildernis?",
+          "answer": "Wilderness Bound"
+        },
+        {
+          "question": "Welke ijzige Minecraft-update verscheen in december 2026?",
+          "answer": "Deep Freeze"
+        },
+        {
+          "question": "Voor welke nieuwe Nintendo-spelcomputer kreeg Minecraft in oktober 2026 een speciale editie?",
+          "answer": "Nintendo Switch 2"
+        },
+        {
+          "question": "Welke bekende puzzelprofessor keerde in december 2026 terug in New World of Steam?",
+          "answer": "Professor Layton"
+        },
+        {
+          "question": "Hoe heet het vierde Pikmin-spel dat in november 2026 een Switch 2-editie met Dandori Academy kreeg?",
+          "answer": "Pikmin 4"
+        },
+        {
+          "question": "Welke Dragon Quest-spin-off verscheen in december 2026 met de ondertitel The Withered World?",
+          "answer": "Dragon Quest Monsters"
+        },
+        {
+          "question": "Welke bekende online bouw- en battle-royalegame stond in 2026 tegenover Roblox in onderzoek naar speeltijd?",
+          "answer": "Fortnite"
+        }
+      ]
+    },
+    {
+      "name": "Voetbal",
+      "questions": [
+        {
+          "question": "Welk land werd wereldkampioen voetbal bij de mannen in 2026?",
+          "answer": "Spanje"
+        },
+        {
+          "question": "Welk land verloor de WK-finale van 2026?",
+          "answer": "Argentinië"
+        },
+        {
+          "question": "Met welke eindstand werd de WK-finale van 2026 beslist?",
+          "answer": "1-0"
+        },
+        {
+          "question": "Hoeveel landen deden mee aan het WK voetbal van 2026?",
+          "answer": "48"
+        },
+        {
+          "question": "Welke drie landen organiseerden samen het WK voetbal van 2026?",
+          "answer": "Canada, Mexico en de Verenigde Staten"
+        },
+        {
+          "question": "Hoeveel groepspoules telde het uitgebreide WK voetbal van 2026?",
+          "answer": "12"
+        },
+        {
+          "question": "Hoeveel wedstrijden werden er op het WK voetbal van 2026 gespeeld?",
+          "answer": "104"
+        },
+        {
+          "question": "In welke maand begon het WK voetbal van 2026?",
+          "answer": "Juni"
+        },
+        {
+          "question": "In welke maand werd de WK-finale van 2026 gespeeld?",
+          "answer": "Juli"
+        },
+        {
+          "question": "Hoeveel teams zaten in iedere groep van het WK voetbal van 2026?",
+          "answer": "Vier"
+        },
+        {
+          "question": "Welke nieuwe knock-outronde telde het WK voetbal van 2026 vóór de achtste finales?",
+          "answer": "Ronde van 32"
+        },
+        {
+          "question": "Welk land won de wedstrijd om de derde plaats op het WK voetbal van 2026?",
+          "answer": "Engeland"
+        },
+        {
+          "question": "Welk land eindigde als vierde op het WK voetbal van 2026?",
+          "answer": "Frankrijk"
+        }
+      ]
+    },
+    {
+      "name": "Overige sport",
+      "questions": [
+        {
+          "question": "In welk land werden de Olympische Winterspelen van 2026 gehouden?",
+          "answer": "Italië"
+        },
+        {
+          "question": "Welke twee plaatsen gaven hun naam aan de Olympische Winterspelen van 2026?",
+          "answer": "Milaan en Cortina d'Ampezzo"
+        },
+        {
+          "question": "Op welke plaats eindigde Nederland op de medaillespiegel van de Olympische Winterspelen van 2026?",
+          "answer": "Derde"
+        },
+        {
+          "question": "Welke Grand Prix sloot het Formule 1-seizoen van 2026 af?",
+          "answer": "Abu Dhabi"
+        },
+        {
+          "question": "In welk land werd de afsluitende Formule 1-race van 2026 gehouden?",
+          "answer": "Verenigde Arabische Emiraten"
+        },
+        {
+          "question": "Welke vijf landen organiseerden gezamenlijk het EK vrouwenhandbal dat in december 2026 begon?",
+          "answer": "Tsjechië, Polen, Roemenië, Slowakije en Turkije"
+        }
+      ]
+    },
+    {
+      "name": "Evenementen en jubilea",
+      "questions": [
+        {
+          "question": "Welke officiële Nederlandse feestdag viel op 27 april 2026?",
+          "answer": "Koningsdag"
+        },
+        {
+          "question": "Welke traditionele Nederlandse politieke dag viel op 15 september 2026?",
+          "answer": "Prinsjesdag"
+        },
+        {
+          "question": "Welke speciale Nederlandse monumentendag bood op 12 september 2026 toegang tot historische gebouwen?",
+          "answer": "Open Monumentendag"
         }
       ]
     }
