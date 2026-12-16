@@ -72,6 +72,31 @@
           "question": "Welk woord koos de Dikke Van Dale in december 2026 tot Woord van het Jaar?",
           "answer": "Koeltekaart",
           "source": "https://inhetnieuws.nl/nieuws-artikelen/nos-jeugdjournaal"
+        },
+        {
+          "question": "Welke bondscoach van Oranje stond in 2026 bovenaan de Google-trendlijst van Nederlandse beroemdheden?",
+          "answer": "Ronald Koeman",
+          "source": "https://nltimes.nl/2026/12/09/world-cup-67-netherlands-searched-google-2026"
+        },
+        {
+          "question": "Welke Nederlandse motivatiespreker stond in 2026 tweede in die lijst van Nederlandse beroemdheden?",
+          "answer": "Emile Ratelband",
+          "source": "https://nltimes.nl/2026/12/09/world-cup-67-netherlands-searched-google-2026"
+        },
+        {
+          "question": "Welke Nederlandse voetbaltrainer van Liverpool stond in 2026 hoog in die lijst?",
+          "answer": "Arne Slot",
+          "source": "https://nltimes.nl/2026/12/09/world-cup-67-netherlands-searched-google-2026"
+        },
+        {
+          "question": "Welke aanvoerder van het Nederlands mannenelftal stond in 2026 in de algemene Google-trendtop tien?",
+          "answer": "Virgil van Dijk",
+          "source": "https://nltimes.nl/2026/12/09/world-cup-67-netherlands-searched-google-2026"
+        },
+        {
+          "question": "Welk Nederlands circuit stond in 2026 centraal in veel zoekvragen over het verdwijnen van een Formule 1-race?",
+          "answer": "Zandvoort",
+          "source": "https://nltimes.nl/2026/12/09/world-cup-67-netherlands-searched-google-2026"
         }
       ]
     },
@@ -403,6 +428,86 @@
           "question": "Hoe heet het beroemde wiskundige vermoeden waarvoor in november 2026 een mogelijk bewijs met AI werd aangekondigd?",
           "answer": "Riemannhypothese",
           "source": "https://www.zmescience.com/science/2026-in-numbers-12-statistics-that-define-the-year-in-science/"
+        },
+        {
+          "question": "Welke NASA-sonde bij Mars werd in december 2026 na 25 jaar uitgeschakeld?",
+          "answer": "Mars Odyssey",
+          "source": "https://www.livescience.com/news/archive/2026/12"
+        },
+        {
+          "question": "Welke NASA-sonde rond Mars vierde in december 2026 haar twintigste jaar van onderzoek?",
+          "answer": "Mars Reconnaissance Orbiter",
+          "source": "https://www.livescience.com/news/archive/2026/12"
+        },
+        {
+          "question": "Welke NASA-ruimtesonde vloog in december 2026 voor de laatste keer langs de aarde op weg naar Jupiter?",
+          "answer": "Europa Clipper",
+          "source": "https://www.livescience.com/news/archive/2026/12"
+        },
+        {
+          "question": "In welk jaar verwachtte NASA in december 2026 dat Europa Clipper Jupiter zou bereiken?",
+          "answer": "2030",
+          "source": "https://www.livescience.com/news/archive/2026/12"
+        },
+        {
+          "question": "Welke Chinese ruimtesonde nam in december 2026 monsters van een quasi-maan van de aarde?",
+          "answer": "Tianwen-2",
+          "source": "https://www.livescience.com/news/archive/2026/12"
+        },
+        {
+          "question": "Welke ruimtetelescoop werd in december 2026 in verband gebracht met mogelijke eerste ontdekkingen van manen buiten ons zonnestelsel?",
+          "answer": "James Webb-ruimtetelescoop",
+          "source": "https://www.livescience.com/news/archive/2026/12"
+        },
+        {
+          "question": "Welke jaarlijkse meteorenzwerm bereikte op 13 december 2026 zijn hoogtepunt?",
+          "answer": "Geminiden",
+          "source": "https://www.livescience.com/news/archive/2026/12"
+        },
+        {
+          "question": "Welk natuurverschijnsel van de zon bracht NASA in december 2026 voor het eerst in driedimensionale video in beeld?",
+          "answer": "Zonnewind",
+          "source": "https://www.livescience.com/news/archive/2026/12"
+        },
+        {
+          "question": "In welk land werden in december 2026 gouden kransen in een circa 2200 jaar oude grafheuvel gemeld?",
+          "answer": "Roemenië",
+          "source": "https://www.livescience.com/news/archive/2026/12"
+        },
+        {
+          "question": "In welk Midden-Amerikaans land werden in december 2026 koninklijke Maya-graven gevonden met behulp van oude plundertunnels?",
+          "answer": "Guatemala",
+          "source": "https://www.livescience.com/news/archive/2026/12"
+        },
+        {
+          "question": "Bij welk beroemd Chinees archeologisch complex werd in december 2026 een zeer oude complete ijzeren wapenrusting gemeld?",
+          "answer": "Het Terracottaleger",
+          "source": "https://www.livescience.com/news/archive/2026/12"
+        },
+        {
+          "question": "Welke middeleeuwse heerser werd in december 2026 in verband gebracht met archeologische sporen in Bohemen?",
+          "answer": "Karel de Grote",
+          "source": "https://www.livescience.com/news/archive/2026/12"
+        },
+        {
+          "question": "In welk hedendaags land liggen die in december 2026 gemelde sporen in Bohemen?",
+          "answer": "Tsjechië",
+          "source": "https://www.livescience.com/news/archive/2026/12"
+        },
+        {
+          "question": "Welke organisatie voor deeltjesonderzoek meldde in december 2026 aanwijzingen voor instantonen?",
+          "answer": "CERN",
+          "source": "https://www.livescience.com/news/archive/2026/12"
+        },
+        {
+          "question": "Welke planeet heeft volgens onderzoek uit december 2026 enorme ondergrondse gletsjers rond zijn breedste vulkaan?",
+          "answer": "Mars",
+          "source": "https://www.livescience.com/news/archive/2026/12"
+        },
+        {
+          "question": "In welk land werd in december 2026 een circa 23000 jaar oud vrouwenskelet met Siberische genetische verwantschap gemeld?",
+          "answer": "Frankrijk",
+          "source": "https://www.livescience.com/news/archive/2026/12"
         }
       ]
     },
@@ -505,6 +610,16 @@
           "question": "Welke acteur won in 2026 Emmy's voor zowel The Beast in Me als Widow's Bay?",
           "answer": "Matthew Rhys",
           "source": "https://apnews.com/article/74d11bf2c7e1c3afa0590c8ed8b90573"
+        },
+        {
+          "question": "Welke Netflix-serie over Hawkins stond in 2026 hoog in de Nederlandse Google-trendlijst voor televisie en film?",
+          "answer": "Stranger Things",
+          "source": "https://nltimes.nl/2026/12/09/world-cup-67-netherlands-searched-google-2026"
+        },
+        {
+          "question": "Welke verfilming van een roman van Emily Brontë stond in 2026 in die Nederlandse filmtrendlijst?",
+          "answer": "Wuthering Heights",
+          "source": "https://nltimes.nl/2026/12/09/world-cup-67-netherlands-searched-google-2026"
         }
       ]
     },
@@ -586,6 +701,21 @@
           "question": "Welke zanger verzorgde in 2026 de Super Bowl-halftimeshow met dansers verkleed als suikerriet?",
           "answer": "Bad Bunny",
           "source": "https://web.mswott.net/p?__src=https%3A%2F%2Fwww.bbc.co.uk%2Fnews&__type=xmlhttprequest&url=https%3A%2F%2Fwww.bbc.co.uk%2Fnews%2Farticles%2Fc6gr8814lzxeo"
+        },
+        {
+          "question": "Welke Amerikaanse zanger met hits als Locked Out of Heaven stond in 2026 bovenaan de Nederlandse Google-trendlijst voor concerten?",
+          "answer": "Bruno Mars",
+          "source": "https://nltimes.nl/2026/12/09/world-cup-67-netherlands-searched-google-2026"
+        },
+        {
+          "question": "Welke Nederlandse zanggroep met jaarlijkse stadionconcerten stond in 2026 hoog in diezelfde concerttrendlijst?",
+          "answer": "De Toppers",
+          "source": "https://nltimes.nl/2026/12/09/world-cup-67-netherlands-searched-google-2026"
+        },
+        {
+          "question": "Welk Limburgs popfestival stond in 2026 in de Nederlandse Google-top voor concerten en festivals?",
+          "answer": "Pinkpop",
+          "source": "https://nltimes.nl/2026/12/09/world-cup-67-netherlands-searched-google-2026"
         }
       ]
     },
@@ -807,6 +937,91 @@
           "question": "Welke Nintendo-game met inktgevechten kreeg op 18 november 2026 een gratis update naar versie 12.0.0?",
           "answer": "Splatoon 3",
           "source": "https://www.nintendo.com/nl-nl/Nieuws/Nieuws-en-updates-11145.html"
+        },
+        {
+          "question": "Welke ruimteheldin staat centraal in het in september 2026 aangekondigde Metroid Ravenous?",
+          "answer": "Samus Aran",
+          "source": "https://www.nintendo.com/us/whatsnew/nintendo-direct-reveals-metroid-ravenous-kirby-and-the-world-beyond-and-more-games-for-nintendo-switch-2-and-nintendo-switch/"
+        },
+        {
+          "question": "Welke roze Nintendo-held kreeg in september 2026 een nieuw aangekondigd driedimensionaal avontuur met de ondertitel World Beyond?",
+          "answer": "Kirby",
+          "source": "https://www.nintendo.com/us/whatsnew/nintendo-direct-reveals-metroid-ravenous-kirby-and-the-world-beyond-and-more-games-for-nintendo-switch-2-and-nintendo-switch/"
+        },
+        {
+          "question": "Welke Final Fantasy VII-game werd in de Nintendo Direct van september 2026 aangekondigd als afsluiting van de trilogie?",
+          "answer": "Final Fantasy VII Revelation",
+          "source": "https://www.nintendo.com/us/whatsnew/nintendo-direct-reveals-metroid-ravenous-kirby-and-the-world-beyond-and-more-games-for-nintendo-switch-2-and-nintendo-switch/"
+        },
+        {
+          "question": "Welke kleurveranderende hagedis staat centraal in een in september 2026 aangekondigd digitaal verstopspel?",
+          "answer": "Kameleon",
+          "source": "https://www.nintendo.com/us/whatsnew/nintendo-direct-reveals-metroid-ravenous-kirby-and-the-world-beyond-and-more-games-for-nintendo-switch-2-and-nintendo-switch/"
+        },
+        {
+          "question": "Welke held van Capcom kreeg in september 2026 een nieuwe aankondiging met de ondertitel Dual Override?",
+          "answer": "Mega Man",
+          "source": "https://www.nintendo.com/us/whatsnew/nintendo-direct-reveals-metroid-ravenous-kirby-and-the-world-beyond-and-more-games-for-nintendo-switch-2-and-nintendo-switch/"
+        },
+        {
+          "question": "Welke GameCube-game met Fox McCloud werd in september 2026 toegevoegd aan Nintendo Classics?",
+          "answer": "Star Fox Adventures",
+          "source": "https://www.nintendo.com/us/whatsnew/nintendo-direct-reveals-metroid-ravenous-kirby-and-the-world-beyond-and-more-games-for-nintendo-switch-2-and-nintendo-switch/"
+        },
+        {
+          "question": "Welke sport beoefent hoofdpersoon Aava in de in september 2026 getoonde game Cairn?",
+          "answer": "Bergbeklimmen",
+          "source": "https://www.nintendo.com/us/whatsnew/nintendo-direct-reveals-metroid-ravenous-kirby-and-the-world-beyond-and-more-games-for-nintendo-switch-2-and-nintendo-switch/"
+        },
+        {
+          "question": "Welke berg probeert Aava te bedwingen in die in 2026 getoonde game?",
+          "answer": "Mount Kami",
+          "source": "https://www.nintendo.com/us/whatsnew/nintendo-direct-reveals-metroid-ravenous-kirby-and-the-world-beyond-and-more-games-for-nintendo-switch-2-and-nintendo-switch/"
+        },
+        {
+          "question": "Welke Final Fantasy VII-held is de hoofdpersoon van Crisis Core, dat in september 2026 voor de Switch 2 verscheen?",
+          "answer": "Zack Fair",
+          "source": "https://www.nintendo.com/us/whatsnew/nintendo-direct-reveals-metroid-ravenous-kirby-and-the-world-beyond-and-more-games-for-nintendo-switch-2-and-nintendo-switch/"
+        },
+        {
+          "question": "Welke gamewereld uit de Zelda-reeks kreeg in september 2026 een aankondiging van een Definitive Edition van Age of Calamity?",
+          "answer": "Hyrule",
+          "source": "https://www.nintendo.com/us/whatsnew/nintendo-direct-reveals-metroid-ravenous-kirby-and-the-world-beyond-and-more-games-for-nintendo-switch-2-and-nintendo-switch/"
+        },
+        {
+          "question": "Welke Nintendo-game met een eiland vol dieren kreeg in januari 2026 versie 3.0?",
+          "answer": "Animal Crossing: New Horizons",
+          "source": "https://nintendoeverything.com/reviewing-nintendos-2026/"
+        },
+        {
+          "question": "Welk soort gebouw werd in januari 2026 toegevoegd aan Animal Crossing: New Horizons om kamers in te richten?",
+          "answer": "Hotel",
+          "source": "https://nintendoeverything.com/reviewing-nintendos-2026/"
+        },
+        {
+          "question": "Welke Nintendo-game over racketsport verscheen in februari 2026?",
+          "answer": "Mario Tennis Fever",
+          "source": "https://nintendoeverything.com/reviewing-nintendos-2026/"
+        },
+        {
+          "question": "Met welke Nintendo-franchise over inktgevechten kreeg Animal Crossing in januari 2026 speciale bewoners?",
+          "answer": "Splatoon",
+          "source": "https://nintendoeverything.com/reviewing-nintendos-2026/"
+        },
+        {
+          "question": "Wie volgde Doug Bowser begin 2026 op als president van Nintendo of America?",
+          "answer": "Devon Pritchard",
+          "source": "https://nintendoeverything.com/reviewing-nintendos-2026/"
+        },
+        {
+          "question": "Welke generatie Pokémon werd in februari 2026 voor het eerst aan fans getoond?",
+          "answer": "De tiende generatie",
+          "source": "https://nintendoeverything.com/reviewing-nintendos-2026/"
+        },
+        {
+          "question": "Voor welk jaar kondigde Nintendo in 2026 de geplande komst van Pokémon Winds en Waves aan?",
+          "answer": "2027",
+          "source": "https://nintendoeverything.com/reviewing-nintendos-2026/"
         }
       ]
     },
@@ -1063,6 +1278,61 @@
           "question": "Welke Keniaanse hardloper verbeterde in 2026 het parcoursrecord van de marathon van Boston?",
           "answer": "John Korir",
           "source": "https://krdo.com/news/national-world/cnn-national/2026/12/14/2026-in-review-fast-facts/"
+        },
+        {
+          "question": "Welk land eindigde in 2026 bovenaan de medaillespiegel van de Olympische Winterspelen?",
+          "answer": "Noorwegen",
+          "source": "https://milanocortina2026.coni.it/en/italia-team/previous-olympic-games/olympic-games/gioco/61%3AMilano_Cortina_2026.html"
+        },
+        {
+          "question": "Welk land werd in 2026 tweede op de olympische wintermedaillespiegel?",
+          "answer": "Verenigde Staten",
+          "source": "https://milanocortina2026.coni.it/en/italia-team/previous-olympic-games/olympic-games/gioco/61%3AMilano_Cortina_2026.html"
+        },
+        {
+          "question": "Hoeveelste werd gastland Italië op de medaillespiegel van de Winterspelen in 2026?",
+          "answer": "Vierde",
+          "source": "https://milanocortina2026.coni.it/en/italia-team/previous-olympic-games/olympic-games/gioco/61%3AMilano_Cortina_2026.html"
+        },
+        {
+          "question": "Welke Braziliaanse skiër won in 2026 de eerste olympische wintermedaille ooit voor Zuid-Amerika?",
+          "answer": "Lucas Pinheiro Braathen",
+          "source": "https://milanocortina2026.coni.it/en/italia-team/previous-olympic-games/olympic-games/gioco/61%3AMilano_Cortina_2026.html"
+        },
+        {
+          "question": "Welke Chinese freestyleskiester stond in 2026 bij drie olympische onderdelen op het podium?",
+          "answer": "Eileen Gu",
+          "source": "https://milanocortina2026.coni.it/en/italia-team/previous-olympic-games/olympic-games/gioco/61%3AMilano_Cortina_2026.html"
+        },
+        {
+          "question": "Bij welke sport behaalde Italië in 2026 voor het eerst olympisch goud in de gemengde aflossing?",
+          "answer": "Shorttrack",
+          "source": "https://milanocortina2026.coni.it/en/italia-team/previous-olympic-games/olympic-games/gioco/61%3AMilano_Cortina_2026.html"
+        },
+        {
+          "question": "Bij welke sleesport won Italië in 2026 zowel het mannen- als vrouwendubbel?",
+          "answer": "Rodelen",
+          "source": "https://milanocortina2026.coni.it/en/italia-team/previous-olympic-games/olympic-games/gioco/61%3AMilano_Cortina_2026.html"
+        },
+        {
+          "question": "Hoeveel medailles won TeamNL op de Paralympische Winterspelen van 2026?",
+          "answer": "Zeven",
+          "source": "https://www.teamnl.org/milaan2026"
+        },
+        {
+          "question": "Hoeveel gouden medailles won Nederland bij de Paralympische Winterspelen van 2026?",
+          "answer": "Drie",
+          "source": "https://www.teamnl.org/milaan2026"
+        },
+        {
+          "question": "Welk land won bij de Winterspelen van 2026 zowel het mannen- als vrouwentoernooi ijshockey?",
+          "answer": "Verenigde Staten",
+          "source": "https://www.nbcolympics.com/news/final-medal-count-2026-milan-cortina-winter-olympics-and-paralympics"
+        },
+        {
+          "question": "Welk land verloor in 2026 beide olympische ijshockeyfinales tegen de Verenigde Staten?",
+          "answer": "Canada",
+          "source": "https://www.nbcolympics.com/news/final-medal-count-2026-milan-cortina-winter-olympics-and-paralympics"
         }
       ]
     },
@@ -1105,6 +1375,11 @@
           "question": "Hoe heette het Europese Mario Kart World-online-evenement dat op 5 december 2026 begon?",
           "answer": "European Winter Wipeout",
           "source": "https://www.nintendo.com/en-gb/News/2026/December/Deep-Freeze-game-drop-now-available-for-Minecraft-on-Nintendo-Switch-and-Nintendo-Switch-2-3262581.html"
+        },
+        {
+          "question": "Welke datum was in 2026 de officiële 250e verjaardag van de Amerikaanse onafhankelijkheidsverklaring?",
+          "answer": "4 juli",
+          "source": "https://www.history.com/articles/2026-events"
         }
       ]
     },
@@ -1185,6 +1460,16 @@
           "question": "Welke technologie had volgens een CBS-bericht in december 2026 voor het eerst meer dan de helft van de Nederlanders vanaf twaalf jaar gebruikt?",
           "answer": "Generatieve AI",
           "source": "https://tweakers.net/tag/Nederland/nieuws/2026/"
+        },
+        {
+          "question": "Welke fundamentele natuurkracht gebruikten onderzoekers volgens een bericht in december 2026 om een signaal door een stenen muur te sturen?",
+          "answer": "Zwaartekracht",
+          "source": "https://www.livescience.com/news/archive/2026/12"
+        },
+        {
+          "question": "Welk apparaat uit de jaren vijftig gebruikten die onderzoekers daarbij in hun experiment uit december 2026?",
+          "answer": "Een lift",
+          "source": "https://www.livescience.com/news/archive/2026/12"
         }
       ]
     },
@@ -1224,6 +1509,41 @@
         {
           "question": "Welke alledaagse term werd volgens ID.nl tussen januari en 8 december 2026 het meest gezocht in Nederland?",
           "answer": "Weer",
+          "source": "https://nltimes.nl/2026/12/09/world-cup-67-netherlands-searched-google-2026"
+        },
+        {
+          "question": "Welk sportevenement stond bovenaan de Nederlandse Google-trendlijst van 2026?",
+          "answer": "Het WK voetbal",
+          "source": "https://nltimes.nl/2026/12/09/world-cup-67-netherlands-searched-google-2026"
+        },
+        {
+          "question": "Welk groot wintersportevenement stond tweede op die Nederlandse trendlijst van 2026?",
+          "answer": "De Olympische Winterspelen",
+          "source": "https://nltimes.nl/2026/12/09/world-cup-67-netherlands-searched-google-2026"
+        },
+        {
+          "question": "Welke streamingvideosite stond volgens ID.nl in 2026 op de vierde plaats van meest gebruikte Nederlandse zoektermen?",
+          "answer": "YouTube",
+          "source": "https://nltimes.nl/2026/12/09/world-cup-67-netherlands-searched-google-2026"
+        },
+        {
+          "question": "Welke term voor digitale misleiding stond vijfde in de Nederlandse Google-trendlijst van 2026?",
+          "answer": "Oplichting",
+          "source": "https://nltimes.nl/2026/12/09/world-cup-67-netherlands-searched-google-2026"
+        },
+        {
+          "question": "Welke programmeertaal stond in 2026 volgens Google bij veelgestelde Nederlandse vragen over de betekenis van een term?",
+          "answer": "PHP",
+          "source": "https://nltimes.nl/2026/12/09/world-cup-67-netherlands-searched-google-2026"
+        },
+        {
+          "question": "Welke VPN-dienst trok in 2026 in Nederland veel zoekopdrachten over zijn prijs?",
+          "answer": "Surfshark",
+          "source": "https://nltimes.nl/2026/12/09/world-cup-67-netherlands-searched-google-2026"
+        },
+        {
+          "question": "Welk Nederlands woord met melk erin verscheen in 2026 bij de opvallende zoektermen onder jongeren?",
+          "answer": "Sloopmelk",
           "source": "https://nltimes.nl/2026/12/09/world-cup-67-netherlands-searched-google-2026"
         }
       ]
@@ -1305,6 +1625,46 @@
           "question": "Wat voor dier is Jonathan, dat in november 2026 in het nieuws kwam vanwege zijn leeftijd van 194 jaar?",
           "answer": "Reuzenschildpad",
           "source": "https://www.sciencedaily.com/news/plants_animals/animals/"
+        },
+        {
+          "question": "Tot welke vogelgroep behoort Wisdom, die in december 2026 opnieuw bij haar broedplaats werd gezien?",
+          "answer": "Albatrossen",
+          "source": "https://www.livescience.com/news/archive/2026/12"
+        },
+        {
+          "question": "Hoeveel opeenvolgende jaren was Wisdom volgens het nieuws van december 2026 naar haar broedgebied teruggekeerd?",
+          "answer": "Zeventig",
+          "source": "https://www.livescience.com/news/archive/2026/12"
+        },
+        {
+          "question": "Welk soort diepzeevis met de bijnaam zwarte duivel werd in december 2026 gefilmd terwijl hij een prooi opat?",
+          "answer": "Hengelvis",
+          "source": "https://www.livescience.com/news/archive/2026/12"
+        },
+        {
+          "question": "In welke Zuid-Amerikaanse woestijn werd in december 2026 een nieuwe lichtgevende schorpioen beschreven?",
+          "answer": "Atacamawoestijn",
+          "source": "https://www.livescience.com/news/archive/2026/12"
+        },
+        {
+          "question": "Welke bekende kleine roofdinosaurus bleek volgens een studie uit december 2026 mogelijk uit vier afzonderlijke soorten te bestaan?",
+          "answer": "Velociraptor",
+          "source": "https://www.livescience.com/news/archive/2026/12"
+        },
+        {
+          "question": "Welke grote roofdinosaurus werd in december 2026 in verband gebracht met bijtwonden op soortgenoten?",
+          "answer": "Spinosaurus",
+          "source": "https://www.livescience.com/news/archive/2026/12"
+        },
+        {
+          "question": "Welk Australisch buideldier werd volgens archeologisch onderzoek uit december 2026 al duizenden jaren geleden naar een Indonesisch eiland meegenomen?",
+          "answer": "Wallaby",
+          "source": "https://www.livescience.com/news/archive/2026/12"
+        },
+        {
+          "question": "Welk vissoort inspireerde in december 2026 een onderzoek naar kunstmatige ogen voor robots?",
+          "answer": "Karper",
+          "source": "https://www.livescience.com/news/archive/2026/12"
         }
       ]
     },
@@ -1330,6 +1690,16 @@
           "question": "Bij welke Amerikaanse stad verscheen in maart 2026 een opvallende vuurbol door een meteoor?",
           "answer": "Cleveland",
           "source": "https://www.history.com/articles/2026-events"
+        },
+        {
+          "question": "Welke voorwerpen uit ongeveer duizend jaar geleden werden in december 2026 in Israël gemeld als bescherming tegen het boze oog?",
+          "answer": "Magische kommen",
+          "source": "https://www.livescience.com/news/archive/2026/12"
+        },
+        {
+          "question": "Welk groot dier stond afgebeeld op een oude munt die in december 2026 in Israël in het nieuws kwam?",
+          "answer": "Een olifant",
+          "source": "https://www.livescience.com/news/archive/2026/12"
         }
       ]
     }
