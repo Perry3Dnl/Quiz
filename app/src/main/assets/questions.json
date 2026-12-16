@@ -218,6 +218,26 @@
           "question": "Welke Canadese dichteres won in oktober 2026 de Nobelprijs voor Literatuur?",
           "answer": "Anne Carson",
           "source": "https://www.sbs.com.au/news/article/canadian-poet-anne-carson-wins-2026-nobel-prize-in-literature/4evz4eoo4"
+        },
+        {
+          "question": "In welke Amerikaanse staat vond de G20-top van december 2026 plaats?",
+          "answer": "Florida",
+          "source": "https://www.reuters.com/world/china/g20-takeaways-boost-russia-warm-welcome-xi-little-progress-ai-2026-12-15/"
+        },
+        {
+          "question": "Welke Chinese president nam deel aan de G20-top in Florida in december 2026?",
+          "answer": "Xi Jinping",
+          "source": "https://www.reuters.com/world/china/g20-takeaways-boost-russia-warm-welcome-xi-little-progress-ai-2026-12-15/"
+        },
+        {
+          "question": "Welk land neemt in 2027 het voorzitterschap van de G20 over, zoals besproken op de top van december 2026?",
+          "answer": "Verenigd Koninkrijk",
+          "source": "https://apnews.com/article/82bb74d00ac9029900fabd2302971d4e"
+        },
+        {
+          "question": "Welk onderwerp stond naast internationale diplomatie centraal op de G20-top van december 2026?",
+          "answer": "Kunstmatige intelligentie (AI)",
+          "source": "https://apnews.com/article/82bb74d00ac9029900fabd2302971d4e"
         }
       ]
     },
@@ -2135,6 +2155,106 @@
           "question": "Welke dure plantaardige olie bleek in Amerikaans onderzoek uit 2026 vaak vermengd met goedkopere oliën in chips en sauzen?",
           "answer": "Avocado-olie",
           "source": "https://www.universityofcalifornia.edu/news/10-surprising-uc-discoveries-2026"
+        },
+        {
+          "question": "Hoe heet de culinaire trend uit het kerstoverzicht van Allerhande in 2026 waarbij klassieke gerechten een moderne draai krijgen?",
+          "answer": "Newstalgia",
+          "source": "https://nieuws.ah.nl/wat-staat-er-deze-kerst-op-tafel-allerhande-deelt-de-foodtrends-van-2026/"
+        },
+        {
+          "question": "Welk Italiaans dessert maakte Allerhande voor kerst 2026 in een versie met speculoos?",
+          "answer": "Tiramisu",
+          "source": "https://nieuws.ah.nl/wat-staat-er-deze-kerst-op-tafel-allerhande-deelt-de-foodtrends-van-2026/"
+        },
+        {
+          "question": "Welke vrucht werd tot mousse verwerkt bij de vernieuwde garnalencocktail van Allerhande in 2026?",
+          "answer": "Avocado",
+          "source": "https://nieuws.ah.nl/wat-staat-er-deze-kerst-op-tafel-allerhande-deelt-de-foodtrends-van-2026/"
+        },
+        {
+          "question": "Welke vorm had het opvallende glazen serveerschaaltje op de kerstcover van Allerhande in 2026?",
+          "answer": "Een kerstbal",
+          "source": "https://nieuws.ah.nl/wat-staat-er-deze-kerst-op-tafel-allerhande-deelt-de-foodtrends-van-2026/"
+        },
+        {
+          "question": "Welke pittige honing werd in het kerstoverzicht van 2026 genoemd als internationale smaakmaker?",
+          "answer": "Hot honey",
+          "source": "https://nieuws.ah.nl/wat-staat-er-deze-kerst-op-tafel-allerhande-deelt-de-foodtrends-van-2026/"
+        },
+        {
+          "question": "Welke Koreaanse gefermenteerde chilipasta werd in dat kerstoverzicht als smaakmaker genoemd?",
+          "answer": "Gochujang",
+          "source": "https://nieuws.ah.nl/wat-staat-er-deze-kerst-op-tafel-allerhande-deelt-de-foodtrends-van-2026/"
+        },
+        {
+          "question": "Welke groente combineerde Allerhande in 2026 met burrata in een gevlochten kerstgerecht?",
+          "answer": "Prei",
+          "source": "https://nieuws.ah.nl/wat-staat-er-deze-kerst-op-tafel-allerhande-deelt-de-foodtrends-van-2026/"
+        },
+        {
+          "question": "Hoe heet de AI-kookassistent in de Albert Heijn-app die in het kerstoverzicht van 2026 werd genoemd?",
+          "answer": "Steijn",
+          "source": "https://nieuws.ah.nl/wat-staat-er-deze-kerst-op-tafel-allerhande-deelt-de-foodtrends-van-2026/"
+        },
+        {
+          "question": "Welke boter met een Italiaanse kruidensaus werd in 2026 als eetbare kerstboom gepresenteerd?",
+          "answer": "Pestoboter",
+          "source": "https://nieuws.ah.nl/wat-staat-er-deze-kerst-op-tafel-allerhande-deelt-de-foodtrends-van-2026/"
+        },
+        {
+          "question": "Welke cake met een opvallende rode kleur zat in het kerstbal-dessert op de cover van Allerhande in 2026?",
+          "answer": "Red velvetcake",
+          "source": "https://nieuws.ah.nl/wat-staat-er-deze-kerst-op-tafel-allerhande-deelt-de-foodtrends-van-2026/"
+        },
+        {
+          "question": "Hoe heet de voedingstrend waarbij mensen bewust meer vezels eten, genoemd in het kerstoverzicht van 2026?",
+          "answer": "Fibremaxxing",
+          "source": "https://nieuws.ah.nl/wat-staat-er-deze-kerst-op-tafel-allerhande-deelt-de-foodtrends-van-2026/"
+        },
+        {
+          "question": "Welke groene Japanse thee bleef volgens het smaakrapport van Oatly in 2026 populair?",
+          "answer": "Matcha",
+          "source": "https://www.oatly.com/nl-nl/things-we-do/initiatives/future-of-taste-vol-2"
+        },
+        {
+          "question": "Welke gefermenteerde theedrank bleef volgens de in 2026 ondervraagde drankexperts de belangrijkste in zijn soort?",
+          "answer": "Kombucha",
+          "source": "https://www.oatly.com/nl-nl/things-we-do/initiatives/future-of-taste-vol-2"
+        },
+        {
+          "question": "Uit welk land komt de gefermenteerde drank tepache, genoemd in het smaakrapport van 2026?",
+          "answer": "Mexico",
+          "source": "https://www.oatly.com/nl-nl/things-we-do/initiatives/future-of-taste-vol-2"
+        },
+        {
+          "question": "Hoe heet de traditionele Turkse drank van gefermenteerde paarse wortels die in het smaakrapport van 2026 werd uitgelicht?",
+          "answer": "Şalgam",
+          "source": "https://www.oatly.com/nl-nl/things-we-do/initiatives/future-of-taste-vol-2"
+        },
+        {
+          "question": "Welke Oost-Europese gefermenteerde drank kreeg volgens het smaakrapport van 2026 online meer aandacht?",
+          "answer": "Kvass",
+          "source": "https://www.oatly.com/nl-nl/things-we-do/initiatives/future-of-taste-vol-2"
+        },
+        {
+          "question": "Welke supermarkt werd in 2026 uitgeroepen tot beste diepvriesformule van het jaar?",
+          "answer": "Aldi",
+          "source": "https://www.levensmiddelenkrant.nl/aldi-verkozen-tot-vriesvers-supermarkt-van-het-jaar"
+        },
+        {
+          "question": "Welk Italiaans geïnspireerd voedingsmerk won in 2026 de merkprijs van het VriesVersPlatform?",
+          "answer": "Crosta Mollica",
+          "source": "https://www.levensmiddelenkrant.nl/aldi-verkozen-tot-vriesvers-supermarkt-van-het-jaar"
+        },
+        {
+          "question": "Welke supermarktketen won in 2026 de Nederlandse MSC-prijs voor duurzame vis?",
+          "answer": "Lidl",
+          "source": "https://www.msc.org/nl/msc-benelux-awards/winnaars-msc-benelux-awards-2026"
+        },
+        {
+          "question": "Welke Zweedse woonwinkel won in 2026 de MSC-prijs voor beste foodservice?",
+          "answer": "IKEA",
+          "source": "https://www.msc.org/nl/msc-benelux-awards/winnaars-msc-benelux-awards-2026"
         }
       ]
     },
@@ -2160,6 +2280,126 @@
           "question": "Welk groot dier stond afgebeeld op een oude munt die in december 2026 in Israël in het nieuws kwam?",
           "answer": "Een olifant",
           "source": "https://www.livescience.com/news/archive/2026/12"
+        },
+        {
+          "question": "Welk dier veroorzaakte in november 2026 in Wisconsin een grasbrand door contact met elektriciteitskabels?",
+          "answer": "Een eekhoorn",
+          "source": "https://newstalkcleveland.com/4064918/wildest-news-stories-2026/"
+        },
+        {
+          "question": "Welke dieren stapten in november 2026 in Detroit onverwacht in een stadsbus?",
+          "answer": "Paarden",
+          "source": "https://newstalkcleveland.com/4064918/wildest-news-stories-2026/"
+        },
+        {
+          "question": "Welke frisdrank probeerde een man in Kansas City in juli 2026 uit een mobiel toilet terug te halen?",
+          "answer": "Mountain Dew",
+          "source": "https://newstalkcleveland.com/4064918/wildest-news-stories-2026/"
+        },
+        {
+          "question": "Welke beroemde televisieauto kreeg in 2026 door een verwarring met een kenteken een snelheidsboete?",
+          "answer": "KITT uit Knight Rider",
+          "source": "https://newstalkcleveland.com/4064918/wildest-news-stories-2026/"
+        },
+        {
+          "question": "Welk fruit namen dieven in april 2026 in grote hoeveelheden mee uit een winkel in Pennsylvania?",
+          "answer": "Bananen",
+          "source": "https://newstalkcleveland.com/4064918/wildest-news-stories-2026/"
+        },
+        {
+          "question": "Hoe noemde een Amerikaanse juf in 2026 het hoekje waar kinderen in haar klas winden mochten laten?",
+          "answer": "Tankstation (gas station)",
+          "source": "https://newstalkcleveland.com/4064918/wildest-news-stories-2026/"
+        },
+        {
+          "question": "Welk dier reisde in januari 2026 per ongeluk in een auto vanuit Amerika naar Belarus?",
+          "answer": "Een wasbeer",
+          "source": "https://newstalkcleveland.com/4064918/wildest-news-stories-2026/"
+        },
+        {
+          "question": "Welk beroemd kunstwerk in Chicago probeerde een groep mensen in november 2026 te verplaatsen?",
+          "answer": "The Bean (Cloud Gate)",
+          "source": "https://newstalkcleveland.com/4064918/wildest-news-stories-2026/"
+        },
+        {
+          "question": "Wat at een beer in oktober 2026 in een bibliotheek in Californië op de honderdste verjaardag van Winnie de Poeh?",
+          "answer": "Honing",
+          "source": "https://newstalkcleveland.com/4064918/wildest-news-stories-2026/"
+        },
+        {
+          "question": "Waarin moesten deelnemers aan een Japanse wedstrijd van een matrassenbedrijf in 2026 zo goed mogelijk presteren?",
+          "answer": "Slapen",
+          "source": "https://newstalkcleveland.com/4064918/wildest-news-stories-2026/"
+        },
+        {
+          "question": "Welk boerderijdier mocht in januari 2026 vanwege de kou bij een gezin in Kentucky op de bank slapen?",
+          "answer": "Een kalf",
+          "source": "https://www.wboc.com/news/national/a-lunar-voyage-a-dog-s-survival-tale-and-other-stories-that-made-us-smile/article_febd0373-b903-5532-9081-8e2d215fdd18.html"
+        },
+        {
+          "question": "In welk Amerikaans nationaal park overleefde de hond Luna in 2026 ruim een maand in haar eentje?",
+          "answer": "Yellowstone",
+          "source": "https://www.wboc.com/news/national/a-lunar-voyage-a-dog-s-survival-tale-and-other-stories-that-made-us-smile/article_febd0373-b903-5532-9081-8e2d215fdd18.html"
+        },
+        {
+          "question": "Welke superheld imiteerde de man die in Arkansas in 2026 iemand in een rolstoel hielp oversteken?",
+          "answer": "Spider-Man",
+          "source": "https://www.wboc.com/news/national/a-lunar-voyage-a-dog-s-survival-tale-and-other-stories-that-made-us-smile/article_febd0373-b903-5532-9081-8e2d215fdd18.html"
+        },
+        {
+          "question": "Welke zeedieren kregen in Florida in 2026 een eigen museum?",
+          "answer": "Kwallen",
+          "source": "https://www.wboc.com/news/national/a-lunar-voyage-a-dog-s-survival-tale-and-other-stories-that-made-us-smile/article_febd0373-b903-5532-9081-8e2d215fdd18.html"
+        },
+        {
+          "question": "Welke stad werd in 2026 nagebouwd in een enorm schaalmodel door vrachtwagenchauffeur Joe Macken?",
+          "answer": "New York",
+          "source": "https://www.wboc.com/news/national/a-lunar-voyage-a-dog-s-survival-tale-and-other-stories-that-made-us-smile/article_febd0373-b903-5532-9081-8e2d215fdd18.html"
+        },
+        {
+          "question": "Van welke groente maakte de Californiër Mike Valladao in 2026 bijzondere uitgesneden kunstwerken?",
+          "answer": "Pompoenen",
+          "source": "https://www.wboc.com/news/national/a-lunar-voyage-a-dog-s-survival-tale-and-other-stories-that-made-us-smile/article_febd0373-b903-5532-9081-8e2d215fdd18.html"
+        },
+        {
+          "question": "In welke Chinese stad liep een mensachtige robot in 2026 een halve marathon in ongeveer vijftig minuten?",
+          "answer": "Beijing (Peking)",
+          "source": "https://www.wboc.com/news/national/a-lunar-voyage-a-dog-s-survival-tale-and-other-stories-that-made-us-smile/article_febd0373-b903-5532-9081-8e2d215fdd18.html"
+        },
+        {
+          "question": "Welk gebouw in Taiwan beklom Alex Honnold in 2026?",
+          "answer": "Taipei 101",
+          "source": "https://www.wboc.com/news/national/a-lunar-voyage-a-dog-s-survival-tale-and-other-stories-that-made-us-smile/article_febd0373-b903-5532-9081-8e2d215fdd18.html"
+        },
+        {
+          "question": "Hoeveel jaar duurde de wereldwijde wandeltocht die Karl Bushby in 2026 voltooide?",
+          "answer": "28 jaar",
+          "source": "https://www.wboc.com/news/national/a-lunar-voyage-a-dog-s-survival-tale-and-other-stories-that-made-us-smile/article_febd0373-b903-5532-9081-8e2d215fdd18.html"
+        },
+        {
+          "question": "Welke vogels geven toeristen in Vietnam volgens een nieuwsbericht van december 2026 een bijzondere massage?",
+          "answer": "Eenden",
+          "source": "https://gorillagazette.co.uk/animals/"
+        },
+        {
+          "question": "Welk huisdier ontsnapte in december 2026 uit een Amerikaans dierenasiel en werd bij een luchthaven teruggevonden?",
+          "answer": "Een hond",
+          "source": "https://gorillagazette.co.uk/animals/"
+        },
+        {
+          "question": "Welk boerderijdier slikte in december 2026 in Canada de trouwringen van een bezoekster in?",
+          "answer": "Een Schotse hooglandkalf",
+          "source": "https://gorillagazette.co.uk/animals/"
+        },
+        {
+          "question": "Welke twee dieren stonden op de winnende foto van de Comedy Wildlife Photography Awards 2026?",
+          "answer": "Een uil en een eekhoorn",
+          "source": "https://www.lemonde.fr/en/science/article/2026/12/09/when-animals-get-funny-our-favorite-photos-from-the-nikon-awards-finalists_6799465_10.html"
+        },
+        {
+          "question": "Welke rock-'n-rollzanger leek volgens de fotobeschrijving op het kapsel van een krokodil bij die fotowedstrijd in 2026?",
+          "answer": "Elvis Presley",
+          "source": "https://www.lemonde.fr/en/science/article/2026/12/09/when-animals-get-funny-our-favorite-photos-from-the-nikon-awards-finalists_6799465_10.html"
         }
       ]
     }
