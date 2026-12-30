@@ -26,10 +26,30 @@ jobs:
           log-accepted-android-sdk-licenses: false
       - name: Testen en APK bouwen
         run: gradle --no-daemon testDebugUnitTest lintDebug assembleDebug
+      - name: Vragenbank in APK controleren
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, re, zipfile
+          source = pathlib.Path('app/src/main/assets/questions.json').read_bytes()
+          bank = json.loads(source)
+          assert bank['title'].strip()
+          assert len(bank['categories']) == 15
+          seen = set()
+          for category in bank['categories']:
+              assert category['name'].strip()
+              for item in category['questions']:
+                  key = re.sub(r'\s+', ' ', item['question'].strip()).lower()
+                  assert key and item['answer'].strip() and key not in seen
+                  seen.add(key)
+          assert len(seen) >= 629, 'Vragenbank onvolledig'
+          with zipfile.ZipFile('app/build/outputs/apk/debug/app-debug.apk') as apk:
+              assert apk.read('assets/questions.json') == source
+          print(f'{len(seen)} unieke vragen in de APK gecontroleerd.')
+          PY
       - name: APK publiceren
         uses: actions/upload-artifact@v4
         with:
-          name: Oudjaarsquiz-1.0.0-${{ github.run_number }}
+          name: Oudjaarsquiz-1.0.1-${{ github.run_number }}
           path: app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
           retention-days: 30
