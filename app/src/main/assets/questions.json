@@ -15,7 +15,7 @@
           "source": "https://www.rijksoverheid.nl/actueel/nieuws/2026/02/23/kabinet-jetten-beedigd"
         },
         {
-          "question": "In welke maand begon het kabinet-Jetten in 2026: januari, februari of maart?",
+          "question": "In welke maand begon het kabinet-Jetten in 2026?",
           "answer": "Februari",
           "source": "https://www.rijksoverheid.nl/actueel/nieuws/2026/02/23/kabinet-jetten-beedigd"
         },
@@ -25,12 +25,12 @@
           "source": "https://www.rijksoverheid.nl/actueel/nieuws/2026/02/23/kabinet-jetten-beedigd"
         },
         {
-          "question": "Waar vierde de koninklijke familie Koningsdag 2026: Dokkum, Dronten of Delft?",
+          "question": "Waar vierde de koninklijke familie Koningsdag 2026?",
           "answer": "Dokkum",
           "source": "https://www.koninklijkhuis.nl/onderwerpen/activiteiten-en-werkzaamheden/koningsdag"
         },
         {
-          "question": "Welke stad werd in 2026 gekozen voor Koningsdag 2027: Lelystad of Leeuwarden?",
+          "question": "Welke stad werd in 2026 gekozen voor Koningsdag 2027?",
           "answer": "Lelystad",
           "source": "https://www.koninklijkhuis.nl/actueel/nieuws/2026/07/06/koningsdag-2027-in-lelystad"
         },
@@ -50,7 +50,7 @@
           "source": "https://www.hartvannederland.nl/112/ongeluk/artikelen/jaaroverzicht-2026-grootste-nieuws-gebeurtenissen-hoogtepunten-dieptepunten"
         },
         {
-          "question": "Wat werd in 2026 teruggevonden na de diefstal uit het Drents Museum: een gouden helm of kroon?",
+          "question": "Wat werd in 2026 teruggevonden na de diefstal uit het Drents Museum?",
           "answer": "Een gouden helm",
           "source": "https://www.om.nl/actueel/nieuws/2026/04/02/geroofde-roemeense-kunstschatten-teruggegeven-aan-roemenie"
         },
@@ -70,12 +70,12 @@
           "source": "https://www.knmi.nl/over-het-knmi/nieuws/weeroverzicht-2026/"
         },
         {
-          "question": "Was 2026 volgens het KNMI een nat of een droog jaar in Nederland?",
-          "answer": "Droog",
+          "question": "Waarvan viel volgens het KNMI in Nederland in 2026 opvallend weinig?",
+          "answer": "Regen (neerslag)",
           "source": "https://www.knmi.nl/over-het-knmi/nieuws/weeroverzicht-2026/"
         },
         {
-          "question": "Welke weerwaarschuwing gaf het KNMI in 2026 elf keer: code geel of code oranje?",
+          "question": "Welke weerwaarschuwing gaf het KNMI in 2026 elf keer?",
           "answer": "Oranje",
           "source": "https://www.knmi.nl/over-het-knmi/nieuws/weeroverzicht-2026/"
         }
@@ -90,7 +90,7 @@
           "source": "https://www.koninklijkhuis.nl/onderwerpen/activiteiten-en-werkzaamheden/staatsbezoeken/inkomende-staatsbezoeken/staatsbezoek-keizer-van-japan"
         },
         {
-          "question": "Hoe heet de Japanse keizer die Nederland in 2026 bezocht: Naruhito of Akihito?",
+          "question": "Welke Japanse keizer bracht in juni 2026 een bezoek aan Nederland?",
           "answer": "Naruhito",
           "source": "https://www.koninklijkhuis.nl/onderwerpen/activiteiten-en-werkzaamheden/staatsbezoeken/inkomende-staatsbezoeken/staatsbezoek-keizer-van-japan"
         },
@@ -100,7 +100,7 @@
           "source": "https://www.koninklijkhuis.nl/onderwerpen/activiteiten-en-werkzaamheden/staatsbezoeken/inkomende-staatsbezoeken"
         },
         {
-          "question": "Welk land bezocht ons koningspaar in december 2026: Qatar of Canada?",
+          "question": "Welk land aan de Perzische Golf bezocht ons koningspaar in december 2026?",
           "answer": "Qatar",
           "source": "https://www.koninklijkhuis.nl/onderwerpen/activiteiten-en-werkzaamheden/staatsbezoeken/uitgaande-staatsbezoeken/staatsbezoek-qatar"
         },
@@ -120,7 +120,7 @@
           "source": "https://www.rijksoverheid.nl/actueel/nieuws/2026/03/19/koninklijk-paar-brengt-werkbezoek-aan-pennsylvania-washington-en-florida"
         },
         {
-          "question": "Welk Afrikaans land bezocht koningin Máxima in november 2026: Ghana of Egypte?",
+          "question": "Welk Afrikaans land bezocht koningin Máxima in november 2026?",
           "answer": "Ghana",
           "source": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/03/koning-en-minister-president-ontvangen-president-van-ghana"
         },
@@ -130,7 +130,7 @@
           "source": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/10/minister-president-jetten-neemt-deel-aan-de-g20-in-miami"
         },
         {
-          "question": "In welke Amerikaanse stad vergaderde Nederland met de G20 in 2026: Miami of New York?",
+          "question": "In welke zonnige stad in Florida vergaderde Nederland met de G20 in 2026?",
           "answer": "Miami",
           "source": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/10/minister-president-jetten-neemt-deel-aan-de-g20-in-miami"
         },
@@ -140,7 +140,7 @@
           "source": "https://www.rijksoverheid.nl/actueel/nieuws/2026/11/30/kabinetsdelegatie-naar-parijs-voor-regeringsconsultaties-en-tech-creators-coalition"
         },
         {
-          "question": "Naar welk land ging de gouden helm uit het Drents Museum in 2026 terug: Roemenië of Italië?",
+          "question": "Naar welk land ging de gouden helm uit het Drents Museum in 2026 terug?",
           "answer": "Roemenië",
           "source": "https://www.om.nl/actueel/nieuws/2026/04/02/geroofde-roemeense-kunstschatten-teruggegeven-aan-roemenie"
         },
@@ -150,13 +150,13 @@
           "source": "https://www.avrotros.nl/article/dit-zijn-de-winnaars-va-gouden-televizier-ring-2026~1645/"
         },
         {
-          "question": "Welk gebouw in Washington stond op het bezoekprogramma van ons koningspaar in 2026: het Witte Huis of het Capitool?",
+          "question": "In welk bekend gebouw in Washington stond het bezoek van ons koningspaar in 2026 gepland?",
           "answer": "Het Witte Huis",
           "source": "https://nos.nl/artikel/2606925-koninklijk-paar-op-werkbezoek-naar-vs-overnachting-bij-trump-in-witte-huis"
         },
         {
-          "question": "Deed Nederland in 2026 mee aan het Eurovisie Songfestival?",
-          "answer": "Nee",
+          "question": "Welk Europees muziekfestival sloeg Nederland in 2026 over?",
+          "answer": "Het Eurovisie Songfestival",
           "source": "https://npo.nl/pers/persberichten-en-publicaties/npo-drukt-op-pauzeknop-eurovisie-songfestival-geen-nederlandse-deelname"
         }
       ]
@@ -165,12 +165,12 @@
       "name": "Pokémon in Nederland",
       "questions": [
         {
-          "question": "In welke Nederlandse stad waren de Pokémon Regional Championships in mei 2026: Utrecht of Amsterdam?",
+          "question": "In welke stad werden in mei 2026 de Nederlandse Pokémon-kampioenschappen gehouden?",
           "answer": "Utrecht",
           "source": "https://www.jaarbeurs.nl/agenda-item/utrecht-pokemon-regional-championships-2026"
         },
         {
-          "question": "In welk gebouw waren de Pokémon-kampioenschappen van Utrecht in 2026: de Jaarbeurs of Carré?",
+          "question": "In welk groot evenementencomplex in Utrecht vonden in 2026 de Pokémon-kampioenschappen plaats?",
           "answer": "De Jaarbeurs",
           "source": "https://www.jaarbeurs.nl/agenda-item/utrecht-pokemon-regional-championships-2026"
         },
@@ -185,12 +185,12 @@
           "source": "https://www.jaarbeurs.nl/agenda-item/utrecht-pokemon-regional-championships-2026"
         },
         {
-          "question": "In welke kustplaats opende in 2026 een Pokémon-ruimtetentoonstelling: Noordwijk of Zandvoort?",
+          "question": "In welke kustplaats opende in 2026 een Pokémon-ruimtetentoonstelling?",
           "answer": "Noordwijk",
           "source": "https://www.space-expo.nl/tentoonstellingen/pokemon-x-esa"
         },
         {
-          "question": "Welk museum organiseerde in Noordwijk in 2026 een Pokémon-tentoonstelling: Space Expo of Naturalis?",
+          "question": "Welk museum organiseerde in Noordwijk in 2026 een Pokémon-tentoonstelling?",
           "answer": "Space Expo",
           "source": "https://www.space-expo.nl/tentoonstellingen/pokemon-x-esa"
         },
@@ -200,7 +200,7 @@
           "source": "https://www.space-expo.nl/tentoonstellingen/pokemon-x-esa"
         },
         {
-          "question": "Hoeveel Pikachu's kon je zoeken bij de speurtocht van Space Expo uit 2026: vijf of tien?",
+          "question": "Hoeveel Pikachu's kon je zoeken bij de speurtocht van Space Expo uit 2026?",
           "answer": "Tien",
           "source": "https://www.space-expo.nl/tentoonstellingen/pokemon-x-esa"
         },
@@ -215,7 +215,7 @@
           "source": "https://www.speelgoedenhobby.nl/nieuws/nederlandse-winnaar-tijdens-pokemon-europe-international-championships-2026-in-londen"
         },
         {
-          "question": "Welk spel won Edwyn Mesman bij het Europese Pokémon-kampioenschap van 2026: kaarten of Pokémon GO?",
+          "question": "Met welk soort Pokémon-spel won Nederlander Edwyn Mesman in Londen in 2026?",
           "answer": "Het kaartspel (Pokémon TCG)",
           "source": "https://www.speelgoedenhobby.nl/nieuws/nederlandse-winnaar-tijdens-pokemon-europe-international-championships-2026-in-londen"
         },
@@ -225,7 +225,7 @@
           "source": "https://www.speelgoedenhobby.nl/nieuws/nederlandse-winnaar-tijdens-pokemon-europe-international-championships-2026-in-londen"
         },
         {
-          "question": "Waar vond de Pokémon-verzamelbeurs Collectable World in april 2026 plaats: Gorinchem of Gouda?",
+          "question": "Waar vond de Pokémon-verzamelbeurs Collectable World in april 2026 plaats?",
           "answer": "Gorinchem",
           "source": "https://www.evenementenhal.nl/calendar/collectable-world/"
         },
@@ -235,7 +235,7 @@
           "source": "https://www.evenementenhal.nl/calendar/collectable-world/"
         },
         {
-          "question": "Was de Pokémon-beurs Collectors Garden in september 2026 in Utrecht of Rotterdam?",
+          "question": "In welke Nederlandse stad vond de Pokémon-beurs Collectors Garden in september 2026 plaats?",
           "answer": "Utrecht",
           "source": "https://collectorsgarden.nl/"
         }
@@ -250,27 +250,27 @@
           "source": "https://www.uu.nl/nieuws/onderzoek-wrapped-2026"
         },
         {
-          "question": "Vonden Utrechtse onderzoekers in 2026 dat kaketoes vliegen leuk vinden? Ja of nee?",
-          "answer": "Ja",
+          "question": "Wat ontdekten Utrechtse onderzoekers in 2026 over hoe kaketoes vliegen ervaren?",
+          "answer": "Ze vinden vliegen leuk",
           "source": "https://www.uu.nl/nieuws/onderzoek-wrapped-2026"
         },
         {
-          "question": "Waarmee zou Mars volgens Utrechtse onderzoekers in 2026 kunnen opwarmen: metaaldeeltjes of suiker?",
-          "answer": "Metaaldeeltjes",
+          "question": "Van welk materiaal waren de deeltjes om Mars op te warmen, genoemd in Utrechts onderzoek in 2026?",
+          "answer": "Metaal",
           "source": "https://www.uu.nl/nieuws/onderzoek-wrapped-2026"
         },
         {
-          "question": "Hoe heet de ruimtemissie waaraan Nederland in 2026 werkte: LISA of LUNA?",
+          "question": "Hoe heet de Europese ruimtemissie waaraan Nederland in 2026 meewerkte en die zwaartekrachtgolven meet?",
           "answer": "LISA",
           "source": "https://www.nlsa.nl/nieuws/europese-ruimtemissie-lisa-onderzoekt-zwaartekrachtgolven-met-nederlandse-hightech/"
         },
         {
-          "question": "Wat gaat LISA volgens Nederlandse ruimtevaartonderzoekers in 2026 bestuderen: zwarte gaten of regenbogen?",
+          "question": "Welke donkere objecten in de ruimte gaat LISA bestuderen, volgens Nederlands onderzoek in 2026?",
           "answer": "Zwarte gaten",
           "source": "https://www.nlsa.nl/nieuws/europese-ruimtemissie-lisa-onderzoekt-zwaartekrachtgolven-met-nederlandse-hightech/"
         },
         {
-          "question": "Hoeveel satellieten krijgt LISA volgens de Nederlandse ruimtevaartorganisatie in 2026: drie of vijf?",
+          "question": "Hoeveel satellieten krijgt LISA volgens de Nederlandse ruimtevaartorganisatie in 2026?",
           "answer": "Drie",
           "source": "https://www.nlsa.nl/nieuws/europese-ruimtemissie-lisa-onderzoekt-zwaartekrachtgolven-met-nederlandse-hightech/"
         },
@@ -280,7 +280,7 @@
           "source": "https://www.nlsa.nl/nieuws/bijdrage-aan-ruimtemissie-harmony-zet-nederlandse-wetenschappers-op-voorsprong/"
         },
         {
-          "question": "Wat kan Harmony straks meten volgens Nederlands ruimtevaartnieuws in 2026: bewegende gletsjers of vliegende vogels?",
+          "question": "Welke bewegende ijsmassa's gaat ruimtemissie Harmony meten, volgens Nederlands nieuws in 2026?",
           "answer": "Bewegende gletsjers",
           "source": "https://www.nlsa.nl/nieuws/bijdrage-aan-ruimtemissie-harmony-zet-nederlandse-wetenschappers-op-voorsprong/"
         },
@@ -290,12 +290,12 @@
           "source": "https://www.provincie.drenthe.nl/actueel/nieuwsberichten/2026/juni/3-000-archeologische-vondsten-drents/"
         },
         {
-          "question": "Hoeveel archeologische vondsten werden in 2026 bij het Nieuwe Drostendiep gedaan: driehonderd of drieduizend?",
+          "question": "Ongeveer hoeveel oude voorwerpen werden in 2026 gevonden bij het Drentse Nieuwe Drostendiep?",
           "answer": "Drieduizend",
           "source": "https://www.provincie.drenthe.nl/actueel/nieuwsberichten/2026/juni/3-000-archeologische-vondsten-drents/"
         },
         {
-          "question": "Welke oude mensensoort onderzochten archeologen in 2026 bij Norg: neanderthalers of Romeinen?",
+          "question": "Welke oude mensensoort onderzochten archeologen in 2026 bij Norg?",
           "answer": "Neanderthalers",
           "source": "https://www.provincie.drenthe.nl/actueel/nieuwsberichten/2026/augustus/archeologisch-onderzoek-neanderthalers/"
         },
@@ -315,7 +315,7 @@
           "source": "https://www.goirle.nl/nieuwsoverzicht/nieuwsbericht/artikel/unieke-archeologische-vondsten-bij-opgravingen-bakertand"
         },
         {
-          "question": "Met welke levende organismen maakten onderzoekers in Delft in 2026 een robotarm: algen of mieren?",
+          "question": "Welke kleine groene organismen bedekten een robotarm die onderzoekers in Delft in 2026 maakten?",
           "answer": "Algen",
           "source": "https://www.tudelft.nl/2026/tnw/zachte-robotarm-aangedreven-door-algen"
         }
@@ -340,7 +340,7 @@
           "source": "https://nos.nl/artikel/2634199-gouden-televizier-ring-voor-de-bondgenoten-presentator-jan-versteegh-wint-ook"
         },
         {
-          "question": "Welke bekende tv-maker kreeg in 2026 een oeuvreprijs: Joop van den Ende of André van Duin?",
+          "question": "Welke Nederlandse tv-producent kreeg in 2026 de Televizier-oeuvreprijs voor zijn hele loopbaan?",
           "answer": "Joop van den Ende",
           "source": "https://www.avrotros.nl/article/dit-zijn-de-winnaars-va-gouden-televizier-ring-2026~1645/"
         },
@@ -360,7 +360,7 @@
           "source": "https://www.avrotros.nl/article/dit-zijn-de-winnaars-va-gouden-televizier-ring-2026~1645/"
         },
         {
-          "question": "Wie won in 2026 een Televizier-Ring voor beste acteur: Annet Malherbe of Carice van Houten?",
+          "question": "Welke actrice won in 2026 een Televizier-Ring voor Rust en Vreugd?",
           "answer": "Annet Malherbe",
           "source": "https://nos.nl/artikel/2634199-gouden-televizier-ring-voor-de-bondgenoten-presentator-jan-versteegh-wint-ook"
         },
@@ -370,7 +370,7 @@
           "source": "https://www.hartvannederland.nl/entertainment/tv/artikelen/sinterklaasjournaal-breekt-eigen-kijkcijferrecord-ruim-23-miljoen-kijkers"
         },
         {
-          "question": "Welke acteur stopte in 2026 als Sinterklaas: Stefan de Walle of Gijs Naber?",
+          "question": "Welke acteur gaf in 2026 zijn rol als Sinterklaas op?",
           "answer": "Stefan de Walle",
           "source": "https://www.hartvannederland.nl/entertainment/tv/artikelen/sinterklaasjournaal-breekt-eigen-kijkcijferrecord-ruim-23-miljoen-kijkers"
         },
@@ -390,12 +390,12 @@
           "source": "https://www.pathe.nl/nl/films/juf-braaksel-en-het-meesterbrein-51375"
         },
         {
-          "question": "Welk consumentenprogramma was in 2026 genomineerd voor de Gouden Televizier-Ring: Kassa of Radar?",
+          "question": "Welk consumentenprogramma van BNNVARA was in 2026 genomineerd voor de Gouden Televizier-Ring?",
           "answer": "Kassa",
           "source": "https://nos.nl/artikel/2634199-gouden-televizier-ring-voor-de-bondgenoten-presentator-jan-versteegh-wint-ook"
         },
         {
-          "question": "Welke Twentse dramaserie was in 2026 genomineerd voor de Gouden Televizier-Ring: Woeste Grond of Flikken Maastricht?",
+          "question": "Welke Twentse dramaserie was in 2026 genomineerd voor de Gouden Televizier-Ring?",
           "answer": "Woeste Grond",
           "source": "https://nos.nl/artikel/2634199-gouden-televizier-ring-voor-de-bondgenoten-presentator-jan-versteegh-wint-ook"
         }
@@ -405,17 +405,17 @@
       "name": "Muziek",
       "questions": [
         {
-          "question": "Welke Nederlandse rapper stond in 2026 bovenaan de Nederlandse Spotify-lijst: Lil Kleine of Snelle?",
+          "question": "Welke Nederlandse rapper werd in 2026 het meest beluisterd op Spotify in Nederland?",
           "answer": "Lil Kleine",
           "source": "https://spotify-nl.pr.co/277334-spotify-onthult-wrapped-2026-dit-zijn-de-best-beluisterde-artiesten-en-nummers/"
         },
         {
-          "question": "Welke rapper werd in 2026 tweede bij Spotify Nederland: Frenna of Boef?",
+          "question": "Welke rapper eindigde tweede in de Nederlandse Spotify-artiestenlijst van 2026?",
           "answer": "Frenna",
           "source": "https://spotify-nl.pr.co/277334-spotify-onthult-wrapped-2026-dit-zijn-de-best-beluisterde-artiesten-en-nummers/"
         },
         {
-          "question": "Welke Nederlandse artiest stond in 2026 derde op Spotify: Ronnie Flex of André Hazes?",
+          "question": "Welke rapper eindigde derde in de Nederlandse Spotify-artiestenlijst van 2026?",
           "answer": "Ronnie Flex",
           "source": "https://spotify-nl.pr.co/277334-spotify-onthult-wrapped-2026-dit-zijn-de-best-beluisterde-artiesten-en-nummers/"
         },
@@ -435,17 +435,17 @@
           "source": "https://npo.nl/pers/persberichten-en-publicaties/blof-geeerd-met-npo-radio-2-top-2000-award"
         },
         {
-          "question": "Welke Nederlandse band won in 2026 de jaarlijst van 100% NL: Son Mieux of Racoon?",
+          "question": "Welke Nederlandse band stond in 2026 bovenaan de jaarlijst van 100% NL met Dark Before the Dawn?",
           "answer": "Son Mieux",
           "source": "https://radiowereld.nl/medianieuws/2026/12/son-mieux-voert-100-nl-jaaroverzicht-aan-met-dark-before-the-dawn/"
         },
         {
-          "question": "Welke zangeres was in 2026 het populairst op 100% NL: Bente of Maan?",
+          "question": "Welke zangeres van Parachute was in 2026 het populairst op de radiozender 100% NL?",
           "answer": "Bente",
           "source": "https://radiowereld.nl/medianieuws/2026/12/son-mieux-voert-100-nl-jaaroverzicht-aan-met-dark-before-the-dawn/"
         },
         {
-          "question": "Welk festival in Biddinghuizen werd in 2026 veel gezocht: Lowlands of Pinkpop?",
+          "question": "Welk festival in Biddinghuizen werd in 2026 veel gezocht?",
           "answer": "Lowlands",
           "source": "https://blog.google/intl/nl-nl/product/google-zoeken/google-year-in-search-2026/"
         },
@@ -475,7 +475,7 @@
           "source": "https://www.omroepflevoland.nl/nieuws/537102/lekker-weertje-he-dit-zijn-vijf-memorabele-weermomenten-van-2026"
         },
         {
-          "question": "Hoeveel minuten luisterden Nederlanders in 2026 gemiddeld per dag naar Spotify: ongeveer 30 of 108?",
+          "question": "Hoeveel minuten luisterden Nederlanders in 2026 ongeveer per dag naar Spotify?",
           "answer": "108 minuten",
           "source": "https://spotify-nl.pr.co/277334-spotify-onthult-wrapped-2026-dit-zijn-de-best-beluisterde-artiesten-en-nummers/"
         }
@@ -485,12 +485,12 @@
       "name": "Gaming en speelgoed",
       "questions": [
         {
-          "question": "Welk bouwspel werd in 2026 beste Nederlandse game: Town to City of Minecraft?",
+          "question": "Hoe heet het bouwspel dat in 2026 de prijs voor beste Nederlandse game won?",
           "answer": "Town to City",
           "source": "https://nos.nl/artikel/2640217-town-to-city-verkozen-tot-beste-nederlandse-game"
         },
         {
-          "question": "Wat bouw je in Town to City, de beste Nederlandse game van 2026: een stad of ruimteschip?",
+          "question": "Wat bouw je in Town to City, de beste Nederlandse game van 2026?",
           "answer": "Een stad",
           "source": "https://nos.nl/artikel/2640217-town-to-city-verkozen-tot-beste-nederlandse-game"
         },
@@ -500,12 +500,12 @@
           "source": "https://nos.nl/artikel/2640217-town-to-city-verkozen-tot-beste-nederlandse-game"
         },
         {
-          "question": "In welke stad werden in 2026 de Dutch Game Awards uitgereikt: Breda of Utrecht?",
+          "question": "In welke stad werden in 2026 de Dutch Game Awards uitgereikt?",
           "answer": "Breda",
           "source": "https://dutchgamesassociation.nl/2026/11/19/winnaars-dutch-game-awards-2026-zijn-bekend/"
         },
         {
-          "question": "Welk Nederlands spel won in 2026 de prijs voor beste game-ontwerp: Bonnie Bear of Minecraft?",
+          "question": "Welke Nederlandse game over een beer en kikkers won in 2026 een prijs voor game-ontwerp?",
           "answer": "Bonnie Bear Saves Frogtime",
           "source": "https://www.dutchgameawards.nl/awards/2026"
         },
@@ -515,7 +515,7 @@
           "source": "https://www.dutchgameawards.nl/awards/2026"
         },
         {
-          "question": "Welk kinderspel won in Nederland in 2026 een prijs: Bende in het Bos of Monopoly?",
+          "question": "Hoe heet het in Nederland bekroonde kinderspel uit 2026 over verdwaalde dieren in het bos?",
           "answer": "Bende in het Bos",
           "source": "https://speelgoedvanhetjaar.nl/publiekswinnaars-2026/"
         },
@@ -530,7 +530,7 @@
           "source": "https://www.geschiktspeelgoed.nl/speelgoed-van-het-jaar/2026"
         },
         {
-          "question": "Welk rekenspel won in 2026 een Nederlandse publieksprijs: Math Masters of Scrabble?",
+          "question": "Hoe heet het rekenspel dat in 2026 een Nederlandse publieksprijs won?",
           "answer": "Math Masters",
           "source": "https://www.geschiktspeelgoed.nl/speelgoed-van-het-jaar/2026"
         },
@@ -555,7 +555,7 @@
           "source": "https://www.geschiktspeelgoed.nl/speelgoed-van-het-jaar/2026"
         },
         {
-          "question": "Welk bedrijf bracht Vogelvrij uit, een prijswinnaar in 2026: 999 Games of Nintendo?",
+          "question": "Welke spelletjesuitgever met een getal in de naam bracht prijswinnaar Vogelvrij uit in 2026?",
           "answer": "999 Games",
           "source": "https://speelgoedvanhetjaar.nl/publiekswinnaars-2026/"
         }
@@ -570,7 +570,7 @@
           "source": "https://www.psv.nl/media/artikel/landskampioen-psv-voor-27e-keer-kampioen-van-nederland"
         },
         {
-          "question": "Hoeveel keer was PSV in april 2026 Nederlands kampioen geworden: 17 of 27 keer?",
+          "question": "Hoeveel keer was PSV in april 2026 Nederlands kampioen geworden?",
           "answer": "27 keer",
           "source": "https://www.psv.nl/media/artikel/landskampioen-psv-voor-27e-keer-kampioen-van-nederland"
         },
@@ -590,7 +590,7 @@
           "source": "https://www.onsoranje.nl/teams/185184/uitslagen"
         },
         {
-          "question": "Welk Afrikaans land versloeg Oranje met 3-1 op het WK van 2026: Tunesië of Egypte?",
+          "question": "Welk Afrikaans land versloeg Oranje met 3-1 op het WK van 2026?",
           "answer": "Tunesië",
           "source": "https://www.onsoranje.nl/teams/185184/uitslagen"
         },
@@ -600,12 +600,12 @@
           "source": "https://www.knvb.nl/nieuws/organisatie/berichten/71960/oranje-uitgeschakeld-op-wk"
         },
         {
-          "question": "Hoe ging Oranje in 2026 onderuit tegen Marokko: via strafschoppen of een doelpunt in extra tijd?",
+          "question": "Hoe werd de wedstrijd Nederland-Marokko op het WK van 2026 uiteindelijk beslist?",
           "answer": "Strafschoppen (penalty's)",
           "source": "https://www.knvb.nl/nieuws/organisatie/berichten/71960/oranje-uitgeschakeld-op-wk"
         },
         {
-          "question": "In welke Amerikaanse stad speelde Oranje zijn eerste WK-wedstrijd in 2026: Dallas of Miami?",
+          "question": "In welke Amerikaanse stad speelde Oranje zijn eerste WK-wedstrijd in 2026?",
           "answer": "Dallas",
           "source": "https://www.onsoranje.nl/teams/185184/uitslagen"
         },
@@ -625,7 +625,7 @@
           "source": "https://www.psv.nl/media/artikel/jaaroverzicht-wedstrijden-uit-2026-die-ons-zullen-bijblijven"
         },
         {
-          "question": "Tegen welke club won PSV Vrouwen in 2026 de Supercup: FC Twente of Ajax?",
+          "question": "Tegen welke club won PSV Vrouwen in 2026 de Supercup?",
           "answer": "FC Twente",
           "source": "https://www.psv.nl/media/artikel/jaaroverzicht-wedstrijden-uit-2026-die-ons-zullen-bijblijven"
         },
@@ -635,7 +635,7 @@
           "source": "https://www.psv.nl/media/artikel/jaaroverzicht-wedstrijden-uit-2026-die-ons-zullen-bijblijven"
         },
         {
-          "question": "Van welke Portugese club won PSV in 2026 in de Champions League: FC Porto of Benfica?",
+          "question": "Van welke Portugese club won PSV in 2026 in de Champions League?",
           "answer": "FC Porto",
           "source": "https://www.psv.nl/media/artikel/jaaroverzicht-wedstrijden-uit-2026-die-ons-zullen-bijblijven"
         }
@@ -645,7 +645,7 @@
       "name": "Overige sport",
       "questions": [
         {
-          "question": "Hoeveel medailles won Nederland op de Winterspelen van 2026: tien, twintig of dertig?",
+          "question": "Hoeveel medailles won Nederland op de Winterspelen van 2026?",
           "answer": "Twintig",
           "source": "https://www.teamnl.org/artikelen/2026/02/alle-medailles-van-teamnl-op-de-winterspelen-in-milaan"
         },
@@ -660,17 +660,17 @@
           "source": "https://over.nos.nl/nieuws/kerst-en-oud-nieuw-programmering-van-de-nos/"
         },
         {
-          "question": "Welke Nederlandse schaatsster won in 2026 olympisch goud op de 500 meter: Femke Kok of Jutta Leerdam?",
+          "question": "Welke Nederlandse schaatsster won in 2026 olympisch goud op de 500 meter?",
           "answer": "Femke Kok",
           "source": "https://www.teamnl.org/artikelen/2026/02/alle-medailles-van-teamnl-op-de-winterspelen-in-milaan"
         },
         {
-          "question": "Welke Nederlandse shorttrackster won in 2026 olympisch goud op de 1000 meter: Xandra Velzeboer of Suzanne Schulting?",
+          "question": "Welke Nederlandse shorttrackster won in 2026 olympisch goud op de 1000 meter?",
           "answer": "Xandra Velzeboer",
           "source": "https://www.teamnl.org/artikelen/2026/02/alle-medailles-van-teamnl-op-de-winterspelen-in-milaan"
         },
         {
-          "question": "Welke Nederlandse schaatser won in 2026 olympisch goud op de massastart: Jorrit Bergsma of Kjeld Nuis?",
+          "question": "Welke Nederlandse schaatser won in 2026 olympisch goud op de massastart?",
           "answer": "Jorrit Bergsma",
           "source": "https://www.teamnl.org/artikelen/2026/02/alle-medailles-van-teamnl-op-de-winterspelen-in-milaan"
         },
@@ -690,17 +690,17 @@
           "source": "https://www.tvgids.nl/nieuws/sport/sportjaar-2026-terugblik-sportieve-hoogtepunten-nos-npo1-2026-12-27"
         },
         {
-          "question": "Welke Nederlander werd in 2026 beste wielrenner van Nederland: Mathieu van der Poel of Wout van Aert?",
+          "question": "Welke Nederlandse wielrenner werd in 2026 verkozen tot beste Nederlandse wielrenner?",
           "answer": "Mathieu van der Poel",
           "source": "https://nos.nl/artikel/2637796-vollering-en-van-der-poel-verkozen-tot-beste-wielrenners-van-het-jaar"
         },
         {
-          "question": "Welke Nederlandse zwemster zwom in 2026 een wereldrecord: Marrit Steenbergen of Ranomi Kromowidjojo?",
+          "question": "Welke Nederlandse zwemster zwom in 2026 een wereldrecord?",
           "answer": "Marrit Steenbergen",
           "source": "https://www.tvgids.nl/nieuws/sport/sportjaar-2026-terugblik-sportieve-hoogtepunten-nos-npo1-2026-12-27"
         },
         {
-          "question": "Hoeveel medailles won Nederland op het EK atletiek in 2026: veertien of vier?",
+          "question": "Hoeveel medailles won Nederland op het EK atletiek in 2026?",
           "answer": "Veertien",
           "source": "https://www.tvgids.nl/nieuws/sport/sportjaar-2026-terugblik-sportieve-hoogtepunten-nos-npo1-2026-12-27"
         },
@@ -715,7 +715,7 @@
           "source": "https://nos.nl/artikel/2596660-olympische-spelen-wk-voetbal-en-nog-heel-veel-meer-het-bomvolle-sportjaar-2026"
         },
         {
-          "question": "Welk WK vond in 2026 naast hockey plaats in het Amsterdamse Bos: roeien of zwemmen?",
+          "question": "Welk WK vond in 2026 naast hockey plaats in het Amsterdamse Bos?",
           "answer": "Roeien",
           "source": "https://nos.nl/artikel/2596660-olympische-spelen-wk-voetbal-en-nog-heel-veel-meer-het-bomvolle-sportjaar-2026"
         }
@@ -735,17 +735,17 @@
           "source": "https://www.rijksoverheid.nl/themas/overheid-en-democratie/prinsjesdag-traditie-en-ceremonie"
         },
         {
-          "question": "Hoeveel jaar bestond het NOS Jeugdjournaal in januari 2026: 35, 45 of 55 jaar?",
+          "question": "Hoeveel jaar bestond het NOS Jeugdjournaal in januari 2026?",
           "answer": "45 jaar",
           "source": "https://nos.nl/artikel/2597087-petra-en-rene-zaten-in-het-eerste-nos-jeugdjournaal-45-jaar-geleden"
         },
         {
-          "question": "Welke nieuwe Efteling-attractie opende in 2026 naast Baron 1898: Hooghmoed of Ravenring?",
+          "question": "Hoe heet de nieuwe vrije val-attractie naast Baron 1898 in de Efteling uit 2026?",
           "answer": "Hooghmoed",
           "source": "https://www.recreatieftotaal.nl/nieuw-in-2026-nieuwe-attracties-jubilea-en-gebiedsvernieuwing-in-de-pretparksector/"
         },
         {
-          "question": "Welke nieuwe Efteling-show begon in april 2026: Magicaluna of Raveleijn?",
+          "question": "Hoe heet de nieuwe Efteling-theatershow die in april 2026 begon?",
           "answer": "Magicaluna",
           "source": "https://www.recreatieftotaal.nl/nieuw-in-2026-nieuwe-attracties-jubilea-en-gebiedsvernieuwing-in-de-pretparksector/"
         },
@@ -755,12 +755,12 @@
           "source": "https://www.recreatieftotaal.nl/nieuw-in-2026-nieuwe-attracties-jubilea-en-gebiedsvernieuwing-in-de-pretparksector/"
         },
         {
-          "question": "Welk pretpark opende in 2026 de StoomCycloon: Drievliet of Toverland?",
+          "question": "Welk pretpark in Den Haag opende in 2026 de StoomCycloon?",
           "answer": "Drievliet",
           "source": "https://www.recreatieftotaal.nl/nieuw-in-2026-nieuwe-attracties-jubilea-en-gebiedsvernieuwing-in-de-pretparksector/"
         },
         {
-          "question": "Welk pretpark opende in 2026 de Sky Sifter: Slagharen of Hellendoorn?",
+          "question": "Welk pretpark met een Wild West-thema opende in 2026 de Sky Sifter?",
           "answer": "Slagharen",
           "source": "https://www.recreatieftotaal.nl/nieuw-in-2026-nieuwe-attracties-jubilea-en-gebiedsvernieuwing-in-de-pretparksector/"
         },
@@ -770,12 +770,12 @@
           "source": "https://www.recreatieftotaal.nl/nieuw-in-2026-nieuwe-attracties-jubilea-en-gebiedsvernieuwing-in-de-pretparksector/"
         },
         {
-          "question": "Welke illusionist speelde in 2026 de jubileumshow Magic Memories: Hans Klok of Victor Mids?",
+          "question": "Welke Nederlandse goochelaar speelde in 2026 de jubileumshow Magic Memories?",
           "answer": "Hans Klok",
           "source": "https://www.recreatieftotaal.nl/nieuw-in-2026-nieuwe-attracties-jubilea-en-gebiedsvernieuwing-in-de-pretparksector/"
         },
         {
-          "question": "Hoeveel jaar bestond Avonturenpark Hellendoorn in 2026: 50 of 90 jaar?",
+          "question": "Hoeveel jaar bestond Avonturenpark Hellendoorn in 2026?",
           "answer": "90 jaar",
           "source": "https://www.recreatieftotaal.nl/nieuw-in-2026-nieuwe-attracties-jubilea-en-gebiedsvernieuwing-in-de-pretparksector/"
         },
@@ -810,17 +810,17 @@
           "source": "https://www.cbs.nl/nl-nl/nieuws/2026/49/meer-mensen-gebruiken-ai-ook-populariteit-slimme-apparaten-gegroeid"
         },
         {
-          "question": "Welke leeftijdsgroep gebruikte in Nederland in 2026 vaker AI: jongeren of 75-plussers?",
+          "question": "Welke leeftijdsgroep in Nederland gebruikte in 2026 het vaakst AI?",
           "answer": "Jongeren",
           "source": "https://www.cbs.nl/nl-nl/nieuws/2026/49/meer-mensen-gebruiken-ai-ook-populariteit-slimme-apparaten-gegroeid"
         },
         {
-          "question": "Hoeveel Nederlanders vanaf twaalf jaar gebruikten in 2026 AI: ongeveer 54 of 14 procent?",
+          "question": "Ongeveer welk percentage Nederlanders vanaf twaalf jaar gebruikte volgens het CBS in 2026 AI?",
           "answer": "54 procent",
           "source": "https://www.cbs.nl/nl-nl/nieuws/2026/49/meer-mensen-gebruiken-ai-ook-populariteit-slimme-apparaten-gegroeid"
         },
         {
-          "question": "Welk apparaat met internet stond in 2026 bij ongeveer twee derde van de Nederlanders thuis: smart-tv of robotstofzuiger?",
+          "question": "Hoe heet de televisie met internet die in 2026 bij bijna twee derde van Nederland voorkwam?",
           "answer": "Een smart-tv",
           "source": "https://www.cbs.nl/nl-nl/nieuws/2026/49/meer-mensen-gebruiken-ai-ook-populariteit-slimme-apparaten-gegroeid"
         },
@@ -830,12 +830,12 @@
           "source": "https://www.cbs.nl/nl-nl/nieuws/2026/49/meer-mensen-gebruiken-ai-ook-populariteit-slimme-apparaten-gegroeid"
         },
         {
-          "question": "Welk huishoudelijk apparaat met internet werd in 2026 door het CBS genoemd: robotstofzuiger of bezem?",
+          "question": "Welk apparaat stofzuigt zelfstandig en kwam in 2026 vaker voor in Nederlandse huishoudens?",
           "answer": "Robotstofzuiger",
           "source": "https://www.cbs.nl/nl-nl/nieuws/2026/49/meer-mensen-gebruiken-ai-ook-populariteit-slimme-apparaten-gegroeid"
         },
         {
-          "question": "Welk draagbaar slim apparaat werd in 2026 door Nederlandse consumenten gebruikt: smartwatch of zandloper?",
+          "question": "Welk slim horloge werd volgens Nederlands onderzoek in 2026 gebruikt om informatie en beweging bij te houden?",
           "answer": "Smartwatch",
           "source": "https://www.cbs.nl/nl-nl/nieuws/2026/49/meer-mensen-gebruiken-ai-ook-populariteit-slimme-apparaten-gegroeid"
         },
@@ -845,32 +845,32 @@
           "source": "https://nos.nl/artikel/2602080-hack-bij-odido-gegevens-miljoenen-klanten-in-handen-van-criminelen"
         },
         {
-          "question": "Hoeveel accounts waren bij het Odido-datalek in 2026 betrokken: zes miljoen of zestigduizend?",
+          "question": "Hoeveel miljoen accounts waren bij het Odido-datalek in 2026 betrokken?",
           "answer": "Ongeveer 6,2 miljoen",
           "source": "https://nos.nl/artikel/2602080-hack-bij-odido-gegevens-miljoenen-klanten-in-handen-van-criminelen"
         },
         {
-          "question": "Welke telefoonaanbieder was in 2026 ook getroffen door het Odido-datalek: Ben of Simpel?",
+          "question": "Welk telefoonmerk met een korte voornaam was in 2026 ook getroffen door het Odido-datalek?",
           "answer": "Ben",
           "source": "https://nos.nl/artikel/2602080-hack-bij-odido-gegevens-miljoenen-klanten-in-handen-van-criminelen"
         },
         {
-          "question": "In welke stad won een robotteam in 2026 de Nederlandse Onderwijspremie: Delft of Leiden?",
+          "question": "In welke stad won een robotteam in 2026 de Nederlandse Onderwijspremie?",
           "answer": "Delft",
           "source": "https://www.tudelft.nl/2026/me/nieuws/tu-delft-team-wint-nederlandse-onderwijspremie-met-mirte-robots"
         },
         {
-          "question": "Wat leerden scholieren bij de Nederlandse MIRTE-workshops in 2026: robotica of schilderen?",
-          "answer": "Robotica",
+          "question": "Wat leerden scholieren bouwen en programmeren bij de MIRTE-workshops in Nederland in 2026?",
+          "answer": "Robots",
           "source": "https://www.tudelft.nl/2026/me/nieuws/tu-delft-team-wint-nederlandse-onderwijspremie-met-mirte-robots"
         },
         {
-          "question": "Waarmee bewoog een zachte robotarm van de TU Delft in 2026: licht of geluid?",
+          "question": "Waarmee werd de zachte robotarm van de TU Delft in 2026 aangestuurd?",
           "answer": "Licht",
           "source": "https://www.tudelft.nl/2026/tnw/zachte-robotarm-aangedreven-door-algen"
         },
         {
-          "question": "Hoe heet de slimme kookassistent in de Albert Heijn-app uit 2026: Steijn of Stijnbot?",
+          "question": "Hoe heet de slimme kookassistent in de Albert Heijn-app uit 2026?",
           "answer": "Steijn",
           "source": "https://nieuws.ah.nl/wat-staat-er-deze-kerst-op-tafel-allerhande-deelt-de-foodtrends-van-2026/"
         },
@@ -885,7 +885,7 @@
       "name": "Internet en sociale media",
       "questions": [
         {
-          "question": "Welk getal werd als internetgrap in 2026 vaak door Nederlanders opgezocht: 67 of 76?",
+          "question": "Welk getal werd als internetgrap in 2026 vaak door Nederlanders opgezocht?",
           "answer": "67",
           "source": "https://blog.google/intl/nl-nl/product/google-zoeken/google-year-in-search-2026/"
         },
@@ -905,7 +905,7 @@
           "source": "https://blog.google/intl/nl-nl/product/google-zoeken/google-year-in-search-2026/"
         },
         {
-          "question": "Welk woord zochten veel Nederlandse jongeren op in 2026: sloopmelk of feestmelk?",
+          "question": "Welk opvallend woord met 'melk' erin zochten veel Nederlandse jongeren op in 2026?",
           "answer": "Sloopmelk",
           "source": "https://blog.google/intl/nl-nl/product/google-zoeken/google-year-in-search-2026/"
         },
@@ -915,12 +915,12 @@
           "source": "https://over.nos.nl/nieuws/faaah-is-het-kinderwoord-van-het-jaar-2026/"
         },
         {
-          "question": "Hoeveel keer was de Kinderwoordverkiezing in 2026 al georganiseerd: drie of tien keer?",
+          "question": "Hoeveel keer was de Kinderwoordverkiezing in 2026 al georganiseerd?",
           "answer": "Drie keer",
           "source": "https://over.nos.nl/nieuws/faaah-is-het-kinderwoord-van-het-jaar-2026/"
         },
         {
-          "question": "Hoeveel Nederlandse kinderen van 10 tot 12 jaar gebruikten in 2026 sociale media: een kwart of driekwart?",
+          "question": "Welk deel van de Nederlandse kinderen van 10 tot 12 jaar gebruikte in 2026 sociale media?",
           "answer": "Driekwart",
           "source": "https://jeugdjournaal.nl/artikel/2643893-nieuwswekker-kinderwoord-medaille-voor-redding"
         },
@@ -935,7 +935,7 @@
           "source": "https://blog.google/intl/nl-nl/product/google-zoeken/google-year-in-search-2026/"
         },
         {
-          "question": "Welke Nederlandse handbalster werd in 2026 veel opgezocht: Estavana Polman of Jutta Leerdam?",
+          "question": "Welke Nederlandse handbalster werd in 2026 veel opgezocht?",
           "answer": "Estavana Polman",
           "source": "https://blog.google/intl/nl-nl/product/google-zoeken/google-year-in-search-2026/"
         },
@@ -965,7 +965,7 @@
       "name": "Dieren en natuur",
       "questions": [
         {
-          "question": "Welk wit zeedier werd in 2026 bij Callantsoog gezien: een beloega of een ijsbeer?",
+          "question": "Welke witte walvisachtige werd in 2026 gezien bij Callantsoog?",
           "answer": "Een beloega (witte dolfijn)",
           "source": "https://nos.nl/artikel/2610600-opvallend-veel-zeedieren-aangespoeld-in-korte-tijd-hoe-komt-dat"
         },
@@ -975,7 +975,7 @@
           "source": "https://nos.nl/artikel/2610600-opvallend-veel-zeedieren-aangespoeld-in-korte-tijd-hoe-komt-dat"
         },
         {
-          "question": "Hoeveel soorten zeezoogdieren werden begin 2026 aan de Nederlandse kust gezien: tien of twintig?",
+          "question": "Hoeveel soorten zeezoogdieren werden begin 2026 aan de Nederlandse kust gezien?",
           "answer": "Tien",
           "source": "https://nos.nl/artikel/2610600-opvallend-veel-zeedieren-aangespoeld-in-korte-tijd-hoe-komt-dat"
         },
@@ -995,22 +995,22 @@
           "source": "https://www.omroepflevoland.nl/nieuws/517402/aangereden-wasbeerhond-gevonden-langs-biddingringweg-dier-komt-steeds-vaker-voor"
         },
         {
-          "question": "Kwam de wasbeerhond die in 2026 vaker in Flevoland werd gezien oorspronkelijk uit Azië of Europa?",
+          "question": "Uit welk werelddeel komt de wasbeerhond die in 2026 vaker in Flevoland werd gezien?",
           "answer": "Azië",
           "source": "https://www.omroepflevoland.nl/nieuws/517402/aangereden-wasbeerhond-gevonden-langs-biddingringweg-dier-komt-steeds-vaker-voor"
         },
         {
-          "question": "Welke zeldzame broedvogel verscheen in 2026 in de Ankeveense Plassen: de witwangstern of de pinguïn?",
+          "question": "Welke zeldzame moerasvogel broedde in 2026 in de Ankeveense Plassen?",
           "answer": "De witwangstern",
           "source": "https://www.natuurmonumenten.nl/natuurgebieden/ankeveense-plassen/nieuws/hollands-ankeveen-broedplaats-voor-zeldzame-witwangstern"
         },
         {
-          "question": "Welke wolven kregen in 2026 jongen in het Nederlandse ZiE-ZOO: manenwolven of poolwolven?",
+          "question": "Welke wolvensoort kreeg in 2026 jongen in het Nederlandse dierenpark ZiE-ZOO?",
           "answer": "De manenwolf",
           "source": "https://www.dierenparkziezoo.nl/zeldzame-geboorte-in-zie-zoo-vier-manenwolfpups-eerste-succes-in-nederland-in-bijna-20-jaar/"
         },
         {
-          "question": "Hoeveel manenwolfpups werden in april 2026 geboren in ZiE-ZOO: twee of vier?",
+          "question": "Hoeveel manenwolfpups werden in april 2026 geboren in ZiE-ZOO?",
           "answer": "Vier",
           "source": "https://www.dierenparkziezoo.nl/zeldzame-geboorte-in-zie-zoo-vier-manenwolfpups-eerste-succes-in-nederland-in-bijna-20-jaar/"
         },
@@ -1020,12 +1020,12 @@
           "source": "https://www.omroepbrabant.nl/nieuws/6037518/dit-was-het-leukste-en-schattigste-nieuws-uit-2026"
         },
         {
-          "question": "Hoe heette de babyneushoorn die in 2026 in de Beekse Bergen werd geboren: Banji of Bambi?",
+          "question": "Hoe heette de babyneushoorn die in 2026 in de Beekse Bergen werd geboren?",
           "answer": "Banji",
           "source": "https://www.omroepbrabant.nl/nieuws/6037518/dit-was-het-leukste-en-schattigste-nieuws-uit-2026"
         },
         {
-          "question": "Welke roze vogels hielpen Utrechtse onderzoekers in 2026: kaketoes of flamingo's?",
+          "question": "Welke roze papegaaiachtige vogels hielpen Utrechtse onderzoekers bij een proef in 2026?",
           "answer": "Roze kaketoes",
           "source": "https://www.uu.nl/nieuws/onderzoek-wrapped-2026"
         },
@@ -1035,7 +1035,7 @@
           "source": "https://www.uu.nl/nieuws/onderzoek-wrapped-2026"
         },
         {
-          "question": "Welke app werd in 2026 gebruikt om dieren in Nieuw Land vast te leggen: Waarneming.nl of Buienradar?",
+          "question": "Welke app werd in 2026 gebruikt om dieren in Nieuw Land vast te leggen?",
           "answer": "Waarneming.nl",
           "source": "https://www.omroepflevoland.nl/nieuws/537000/wat-leeft-er-in-nationaal-park-nieuw-land-bijna-5.000-mensen-gingen-op-onderzoek-uit"
         }
@@ -1050,7 +1050,7 @@
           "source": "https://nieuws.ah.nl/wat-staat-er-deze-kerst-op-tafel-allerhande-deelt-de-foodtrends-van-2026/"
         },
         {
-          "question": "Welke vrucht verwerkte Allerhande in 2026 tot mousse bij een garnalencocktail: avocado of appel?",
+          "question": "Welke groene vrucht verwerkte Allerhande in 2026 tot mousse bij een garnalencocktail?",
           "answer": "Avocado",
           "source": "https://nieuws.ah.nl/wat-staat-er-deze-kerst-op-tafel-allerhande-deelt-de-foodtrends-van-2026/"
         },
@@ -1065,12 +1065,12 @@
           "source": "https://nieuws.ah.nl/wat-staat-er-deze-kerst-op-tafel-allerhande-deelt-de-foodtrends-van-2026/"
         },
         {
-          "question": "Welke groente vlocht Allerhande in 2026 in een kerstgerecht met burrata: prei of wortel?",
+          "question": "Welke groente vlocht Allerhande in 2026 in een kerstgerecht met burrata?",
           "answer": "Prei",
           "source": "https://nieuws.ah.nl/wat-staat-er-deze-kerst-op-tafel-allerhande-deelt-de-foodtrends-van-2026/"
         },
         {
-          "question": "Welke boter vormde Allerhande in 2026 tot een kerstboom: pestoboter of knoflookboter?",
+          "question": "Welke groene kruidenboter vormde Allerhande in 2026 tot een kerstboom?",
           "answer": "Pestoboter",
           "source": "https://nieuws.ah.nl/wat-staat-er-deze-kerst-op-tafel-allerhande-deelt-de-foodtrends-van-2026/"
         },
@@ -1095,12 +1095,12 @@
           "source": "https://nieuws.ah.nl/wat-staat-er-deze-kerst-op-tafel-allerhande-deelt-de-foodtrends-van-2026/"
         },
         {
-          "question": "Welk Zwols restaurant hield in 2026 drie Michelinsterren: De Librije of De Beren?",
+          "question": "Welk Zwols restaurant hield in 2026 drie Michelinsterren?",
           "answer": "De Librije",
           "source": "https://www.michelin.com/en/publications/products-and-services/the-2026-michelin-guide-netherlands"
         },
         {
-          "question": "Hoeveel Nederlandse restaurants kregen in 2026 hun eerste Michelinster: zeven of zeventig?",
+          "question": "Hoeveel Nederlandse restaurants kregen in 2026 hun eerste Michelinster?",
           "answer": "Zeven",
           "source": "https://www.michelin.com/en/publications/products-and-services/the-2026-michelin-guide-netherlands"
         },
@@ -1110,12 +1110,12 @@
           "source": "https://www.michelin.com/en/publications/products-and-services/the-2026-michelin-guide-netherlands"
         },
         {
-          "question": "Welke supermarkt werd in 2026 in Nederland verkozen tot beste diepvries-supermarkt: Aldi of Jumbo?",
+          "question": "Welke supermarkt werd in 2026 in Nederland verkozen tot beste diepvries-supermarkt?",
           "answer": "Aldi",
           "source": "https://www.levensmiddelenkrant.nl/aldi-verkozen-tot-vriesvers-supermarkt-van-het-jaar"
         },
         {
-          "question": "Welke supermarkt won in 2026 de Nederlandse MSC-prijs voor duurzame vis: Lidl of Albert Heijn?",
+          "question": "Welke supermarkt won in 2026 de Nederlandse MSC-prijs voor duurzame vis?",
           "answer": "Lidl",
           "source": "https://www.msc.org/nl/msc-benelux-awards/winnaars-msc-benelux-awards-2026"
         }
@@ -1140,7 +1140,7 @@
           "source": "https://www.omroepbrabant.nl/nieuws/6037518/dit-was-het-leukste-en-schattigste-nieuws-uit-2026"
         },
         {
-          "question": "Wat verzamelde Kitty uit Hilvarenbeek in 2026 voor een kunstwerk: broodclipjes of kurken?",
+          "question": "Wat verzamelde Kitty uit Hilvarenbeek in 2026 voor een kunstwerk?",
           "answer": "Broodclipjes",
           "source": "https://www.omroepbrabant.nl/nieuws/6037518/dit-was-het-leukste-en-schattigste-nieuws-uit-2026"
         },
@@ -1160,7 +1160,7 @@
           "source": "https://jeugdjournaal.nl/l/2602805"
         },
         {
-          "question": "Waar diende Veldhoven in 2026 de recordpoging polonaise in: Guinness World Records of FIFA?",
+          "question": "Bij welke organisatie voor wereldrecords meldde Veldhoven in 2026 zijn polonaiserecordpoging?",
           "answer": "Guinness World Records",
           "source": "https://jeugdjournaal.nl/l/2602805"
         },
@@ -1170,22 +1170,22 @@
           "source": "https://westervoort1300.nl/skippybalrecord-zet-westervoort-wereldwijd-op-de-kaart/"
         },
         {
-          "question": "Wat deed Nederlander Bob van de Burgt in 2026 24 uur lang: windsurfen of fietsen?",
+          "question": "Welke watersport deed Nederlander Bob van de Burgt in juni 2026 24 uur lang?",
           "answer": "Windsurfen",
           "source": "https://jeugdjournaal.nl/l/2618039"
         },
         {
-          "question": "Hoeveel kilometer windsurfte Bob in 2026 in 24 uur: ongeveer 75 of 765?",
+          "question": "Hoeveel kilometer windsurfte Bob van de Burgt in 24 uur in 2026?",
           "answer": "765 kilometer",
           "source": "https://jeugdjournaal.nl/l/2618039"
         },
         {
-          "question": "Waarvoor zamelde Bob van de Burgt in 2026 geld in: een goed doel of een nieuwe surfplank?",
+          "question": "Waarvoor zamelde wereldrecordhouder Bob van de Burgt in 2026 geld in?",
           "answer": "Een goed doel",
           "source": "https://jeugdjournaal.nl/l/2618039"
         },
         {
-          "question": "In welke leeftijdscategorie liep Opa Wim in 2026 een Nederlands marathonrecord: 40-plus of 80-plus?",
+          "question": "In welke leeftijdscategorie liep Opa Wim in 2026 een Nederlands marathonrecord?",
           "answer": "80-plus",
           "source": "https://www.runners.nl/nieuws/opa-wim-wint-hardloopmoment-van-het-jaar-2026"
         },
@@ -1195,7 +1195,7 @@
           "source": "https://jeugdjournaal.nl/l/2602805"
         },
         {
-          "question": "Welk hulpmiddel was bij de dorpsquiz in Zeewolde eind 2026 niet toegestaan: AI of een pen?",
+          "question": "Welk digitaal hulpmiddel was bij de dorpsquiz in Zeewolde eind 2026 niet toegestaan?",
           "answer": "AI (kunstmatige intelligentie)",
           "source": "https://www.omroepflevoland.nl/nieuws/537306/nieuwsoverzicht-3112-or-noodbevel-rond-atolplaza-%2A-oudejaarsdag-in-flevoland"
         }
