@@ -37,11 +37,16 @@ jobs:
           seen = set()
           for category in bank['categories']:
               assert category['name'].strip()
+              assert len(category['questions']) >= 15, 'Categorie onvolledig'
               for item in category['questions']:
                   key = re.sub(r'\s+', ' ', item['question'].strip()).lower()
                   assert key and item['answer'].strip() and key not in seen
+                  assert '2026' in item['question'], 'Jaartal ontbreekt'
+                  assert item['source'].startswith('https://'), 'Bron ontbreekt'
+                  assert len(item['question'].split()) <= 20, 'Vraag te lang'
                   seen.add(key)
-          assert len(seen) >= 629, 'Vragenbank onvolledig'
+          assert len(seen) >= 225, 'Nederlandse familievragenbank onvolledig'
+          assert len({len(c['questions']) for c in bank['categories']}) == 1, 'Categorieën niet in balans'
           with zipfile.ZipFile('app/build/outputs/apk/debug/app-debug.apk') as apk:
               assert apk.read('assets/questions.json') == source
           print(f'{len(seen)} unieke vragen in de APK gecontroleerd.')
@@ -49,7 +54,7 @@ jobs:
       - name: APK publiceren
         uses: actions/upload-artifact@v4
         with:
-          name: Oudjaarsquiz-1.0.1-${{ github.run_number }}
+          name: Oudjaarsquiz-1.0.2-${{ github.run_number }}
           path: app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
           retention-days: 30
